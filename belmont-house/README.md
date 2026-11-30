@@ -1,6 +1,7 @@
 # Belmont House Airshow
 
-New project, started 30 November 2026. Budget: **£70,000**.
+New project, started 30 November 2026. Budget: **£70,000**. Draft costs:
+**£63,285** (30 November 2026), leaving £6,715 headroom. See `BUDGET.md`.
 
 This folder carries everything learned from the Headcorn International Airshow
 (HIA26 and the HIA27 campaign) into the new show. Nothing here is shared with
@@ -10,24 +11,26 @@ the Headcorn files except the build tools, which are reused, not copied.
 |---|---|
 | `README.md` | Facts, open questions and project setup |
 | `PLAYBOOK.md` | What Headcorn taught us, rewritten for Belmont |
-| `budget.csv` | The £70k, line by line, with status and notes |
-| `BUDGET.md` | How the £70k is split, why, and the break-even maths |
+| `budget.csv` | Every line of the 30 Nov draft, with flags |
+| `BUDGET.md` | Summary, what to check, headroom plan, break-even |
 | `TIMELINE.md` | Month-by-month plan, counted back from show day |
 
 ## Facts - fill these in before anything is published
 
 Every `[CONFIRM]` stays out of public copy until it's filled.
 
-- Name: Belmont House Airshow [CONFIRM final name and year]
+- Name: Belmont Airshow 2027 (from the draft budget) [CONFIRM public name]
 - Dates: [CONFIRM]
 - Venue: Belmont House [CONFIRM which Belmont House. If it's Belmont House and
   Gardens near Faversham, Kent (Throwley, ME13), Headcorn Aerodrome is roughly
   20 miles away and could be the operating base.]
 - Organiser: [CONFIRM - AMP Productions Limited, a new company, or the house]
-- Budget £70,000: [CONFIRM - total event budget, or marketing only. The budget
-  files assume total event budget. If it's marketing only, see the note at the
-  end of `BUDGET.md`.]
-- Capacity: [CONFIRM - parking and site licence limit]
+- Budget: £70,000 total event budget. Draft costs £63,285.
+- From the draft: two static WWI aircraft, Spitfires, model and battle pyro,
+  a firework display, a Spitfire hospitality enclosure, camping, a fun fair,
+  a bar, a simulator, trade stalls and vehicle entries. Gate sales as well as
+  advance tickets.
+- Capacity: [CONFIRM - the draft orders 2,000 wristbands]
 - Ticketing: [CONFIRM - Ticketflex or Weeztix, as at Headcorn]
 - Website and socials: [CONFIRM domain and handles. Register them now.]
 
@@ -40,9 +43,8 @@ the show:
   No arrivals day, no taxiing past the crowd, no Fighter Row on the flightline.
 - The ground show, the house and the gardens carry the day between displays.
   Plan for a 3-4 hour flying window, not 6.
-- Premium is different. Sell the house: terrace hospitality, a garden picnic
-  enclosure, a house tour. Mustang Lounge sold out at Headcorn - the same
-  buyers will pay for this.
+- Premium is the Spitfire enclosure. Mustang Lounge sold out at Headcorn - the
+  same buyers will pay for this. The draft has no cost against it yet.
 - Permissions: a flying display needs CAA permission under CAP 403, a Flying
   Display Director, and a display line agreed with the house. Start this first.
   It sets the date and the crowd line, and the crowd line sets capacity.
