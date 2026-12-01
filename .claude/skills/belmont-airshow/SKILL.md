@@ -15,14 +15,14 @@ audience for year two. Every output should move tickets, income or coverage.
 If it doesn't, say so and suggest what would.
 
 ## Facts so far
-- Budget: £70,000. Draft costs £63,545 (30 Nov 2026). Headroom £6,455.
-- Proposed headroom: £5,000 contingency, £1,000 photography and video, £455
-  held for the VIP marquee hospitality quote.
+- Budget: £70,000. Costs £69,660 incl. £6,115 VIP food (1 Dec 2026). £340 left.
+- Income £125,218 at 3,000 people (tickets £114,478), profit £55,558.
+  Based on Headcorn 2026 mix and per-visitor spend. See BUDGET.md, Income.
 - Programme from the draft: two static WWI aircraft, Spitfires, model and
   battle pyro, firework display, VIP marquee, camping, fun
   fair, bar, simulator, trade stalls, vehicle entries.
 - Advance tickets and gate sales. 3,000 wristbands budgeted.
-- Break-even at 3,000 people: £21.18 a head on the draft, £23.33 on £70k.
+- Break-even roughly 1,600 people.
 - Date: Saturday 28 August 2027. On sale Monday 11 January 2027.
 - Prices: adult £39 advance (£45 gate), children 5-15 £15, under 5s free,
   family (2+2) £95, premiere seating £59 (name TBC), VIP marquee £190 (lunch,
@@ -31,8 +31,8 @@ If it doesn't, say so and suggest what would.
 - Not yet known: exact venue layout, title, sponsor, income figures. Never invent them. Mark `[CONFIRM]`.
 
 ## Open checks
-1. Income side of the budget is empty.
-2. VIP marquee hospitality has no cost yet.
+1. Income is modelled, not sold. VIP (195 at £190) is the biggest risk.
+2. Contingency no longer fits under £70k.
 3. Insurance and radios possibly double counted (up to £750).
 4. Commentator £150 looks low.
 5. Does "Spitfires etc £15,000" include positioning and fuel?

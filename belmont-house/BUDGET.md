@@ -70,3 +70,43 @@ income line working, not tickets alone.
 - **Gate sales:** Belmont sells on the gate, which Headcorn doesn't. Keep the
   gate price above the advance price, so people buy before checking the
   forecast.
+
+## Income (added 1 December 2026)
+
+Worked out from AMP's Headcorn 2026 actuals (Dropbox: `Finance info & POs/HIA
+budget 2026 and PL Projection LIVE UPDATED.xlsx`), scaled to 3,000 people.
+The sent budget has an "Income workings" sheet with the formulas.
+
+**Headcorn 2026 ticket mix (Sat and Sun attendance-days, 8,134):**
+- General admission 86.8%, Fighter Row 6.7%, Mustang Lounge 6.5%.
+- Within general admission: adults 69.6%, people on family tickets 21.2%,
+  children and carers 9.1%.
+
+**Belmont at 3,000 people:**
+
+| Ticket | People | Tickets | Price | Net of VAT |
+|---|---:|---:|---:|---:|
+| Adult, advance | 1,631 | 1,631 | £39 | £53,008 |
+| Adult, gate (10%, assumption) | 181 | 181 | £45 | £6,788 |
+| Child 5 to 15 | 240 | 240 | £15 | £3,000 |
+| Family (2+2) | 552 | 138 | £95 | £10,925 |
+| Premiere seating | 201 | 201 | £59 | £9,883 |
+| VIP marquee | 195 | 195 | £190 | £30,875 |
+| **Tickets** | **3,000** | | | **£114,478** |
+
+**Other income, Headcorn net per visitor (9,238 people incl. Friday):**
+trade stands £1.20, catering £0.76, bar £0.54, fun fair £0.04, simulator
+£0.05, camping £0.99. At 3,000: £10,740. Programme not included.
+
+**VIP food and drink:** Headcorn Mustang Lounge cost £16,590 for 529 guests,
+£31.36 a head. At 195 guests: £6,115, now in expenditure.
+
+**Result:** expenditure £69,660, income £125,218, profit £55,558.
+Break-even is roughly 1,600 people.
+
+**Risks:**
+- VIP is 27% of ticket income on a first-year show at £190. Headcorn sold
+  about 265 a day at £140 against 400 places. If Belmont sells 100 VIP,
+  profit drops by about £13,000.
+- Expenditure is now £69,660, so only £340 is left under £70k. The
+  £5,000 contingency and £1,000 media team proposed earlier no longer fit.
