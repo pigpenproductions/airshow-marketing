@@ -120,3 +120,7 @@ shared for promotion. Credit every photo.
       didn't opt out. Do not send to non-subscribers (bought-in lists, partner
       contacts, enquiries) without consent under PECR.
 - [ ] Subject and preheader read well together in the inbox preview.
+
+## Other projects
+
+- `belmont-house/`: Belmont House Airshow, new project, £70k budget. Start at `belmont-house/README.md`.

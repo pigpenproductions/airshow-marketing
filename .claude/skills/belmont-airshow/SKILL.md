@@ -1,0 +1,62 @@
+---
+name: belmont-airshow
+description: Use for any Belmont Airshow 2027 task - budget, plans, announcements, ads, press, partners, emails, website, social. Carries over everything learned from the Headcorn International Airshow.
+---
+
+# Belmont Airshow 2027
+
+New show, set up 30 November 2026. Budget £70,000 total. Files live in
+`belmont-house/`: read `README.md` (facts), `BUDGET.md` and `budget.csv`
+(money), `PLAYBOOK.md` (how we sell), `TIMELINE.md` (when).
+
+## The job
+Run a first-year airshow at Belmont that breaks even on £70k and builds an
+audience for year two. Every output should move tickets, income or coverage.
+If it doesn't, say so and suggest what would.
+
+## Facts so far
+- Budget: £70,000. Draft costs £63,285 (30 Nov 2026). Headroom £6,715.
+- Proposed headroom: £5,000 contingency, £1,000 photography and video, £715
+  held for the Spitfire enclosure.
+- Programme from the draft: two static WWI aircraft, Spitfires, model and
+  battle pyro, firework display, Spitfire hospitality enclosure, camping, fun
+  fair, bar, simulator, trade stalls, vehicle entries.
+- Advance tickets and gate sales. 2,000 wristbands ordered.
+- Break-even at 2,000 people: £31.64 a head on the draft, £35 on £70k.
+- Not yet known: dates, exact venue, organiser, capacity, ticket prices,
+  income figures. Never invent them. Mark `[CONFIRM]`.
+
+## Open checks
+1. Income side of the budget is empty.
+2. Spitfire enclosure has no cost or price.
+3. Insurance and radios possibly double counted (up to £750).
+4. Commentator £150 looks low.
+5. Does "Spitfires etc £15,000" include positioning and fuel?
+6. Card and ticketing fees not shown.
+
+## Headcorn truths that carry over
+1. General admission is a last-minute, weather-led buy. About 40% sold in the
+   final six days. Spend about 60% of ads in the final three weeks.
+2. Premium buyers plan early. Sell the Spitfire enclosure first.
+3. Each price step is a marketing event with its own countdown.
+4. Aircraft announcements and Reels sell tickets. Generic posts don't.
+5. Meta works only with purchase tracking. Pixel first.
+6. Concrete facts beat adjectives.
+7. Build the media team first.
+8. Keep the gate price above the advance price.
+
+## Rules
+- British English. Short declarative sentences. Hyphens, never em or en dashes.
+- Never: "unforgettable", "iconic", "don't miss out", "world-class",
+  "best in the UK", "biggest". No emoji in emails.
+- Name an aircraft only once the operator confirms it. Verify history claims.
+- Headcorn photos are not cleared for Belmont. Credit every photo.
+- PECR: email only people who opted in, or bought from the same organiser.
+- One recommendation first. Simplest version first. Complete files.
+- Campaign ideas must say what number they move, what they cost and when.
+- Complaints go private first. Exhibitors get warmth.
+- Never link Alex or AMP to BoB26 Woodchurch.
+
+## When the budget changes
+Update `belmont-house/budget.csv` first, recheck the total with a script,
+then update `BUDGET.md` and the figures in this skill.
