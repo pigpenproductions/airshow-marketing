@@ -16,8 +16,8 @@ If it doesn't, say so and suggest what would.
 
 ## Facts so far
 - Budget: £70,000. Draft costs £63,545 (30 Nov 2026). Headroom £6,455.
-- Proposed headroom: £5,000 contingency, £1,000 photography and video, £715
-  held for the Spitfire enclosure.
+- Proposed headroom: £5,000 contingency, £1,000 photography and video, £455
+  held for the VIP marquee hospitality quote.
 - Programme from the draft: two static WWI aircraft, Spitfires, model and
   battle pyro, firework display, VIP marquee, camping, fun
   fair, bar, simulator, trade stalls, vehicle entries.
