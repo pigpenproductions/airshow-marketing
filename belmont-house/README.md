@@ -23,7 +23,7 @@ Every `[CONFIRM]` stays out of public copy until it's filled.
 - Date: Saturday 28 August 2027 (agreed). Tickets on sale Monday 11 January 2027.
 - Prices: general admission £39, premiere seating £59 (name TBC), VIP marquee £190.
 - Target audience: 3,000, mixed family.
-- Title: to be agreed. Suggestion: "Belmont Airshow Turns Back Time".
+- Title: suggested "Belmont Turns Back Time Airshow".
 - Sponsor: to be agreed. Example: Bremont.
 - Venue: Belmont House [CONFIRM which Belmont House. If it's Belmont House and
   Gardens near Faversham, Kent (Throwley, ME13), Headcorn Aerodrome is roughly
