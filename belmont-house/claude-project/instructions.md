@@ -13,7 +13,7 @@ If it doesn't, say so and suggest what would.
 - Budget: £70,000. Costs £69,660 incl. £6,115 VIP food (1 Dec 2026). £340 left.
 - Income £125,218 at 3,000 people (tickets £114,478), profit £55,558.
   Based on Headcorn 2026 mix and per-visitor spend. See BUDGET.md, Income.
-- Programme from the draft: two static WWI aircraft, Spitfires, model and
+- Programme from the draft: WWI aircraft (flying and static), other flying displays, model and
   battle pyro, firework display, VIP marquee, camping, fun
   fair, bar, simulator, trade stalls, vehicle entries.
 - Advance tickets and gate sales. 3,000 wristbands budgeted.

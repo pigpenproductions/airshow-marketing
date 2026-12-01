@@ -32,7 +32,7 @@ Every `[CONFIRM]` stays out of public copy until it's filled.
   20 miles away and could be the operating base.]
 - Organiser: A.M.P. Productions Limited.
 - Budget: £70,000 total event budget. Draft costs £63,545.
-- From the draft: two static WWI aircraft, Spitfires, model and battle pyro,
+- From the draft: WWI aircraft (flying and static), other flying displays, model and battle pyro,
   a firework display, a VIP marquee, camping, a fun fair,
   a bar, a simulator, trade stalls and vehicle entries. Gate sales as well as
   advance tickets.
