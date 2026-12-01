@@ -19,7 +19,9 @@ If it doesn't, say so and suggest what would.
 - Advance tickets and gate sales. 3,000 wristbands budgeted.
 - Break-even at 3,000 people: £21.18 a head on the draft, £23.33 on £70k.
 - Date: Saturday 28 August 2027. On sale Monday 11 January 2027.
-- Prices: general admission £39, premiere seating £59 (name TBC), VIP marquee £190.
+- Prices: adult £39 advance (£45 gate), children 5-15 £15, under 5s free,
+  family (2+2) £95, premiere seating £59 (name TBC), VIP marquee £190 (lunch,
+  drinks, reserved parking). Proposed to Belmont 1 Dec 2026.
 - Target 3,000, mixed family. Organiser: A.M.P. Productions Limited.
 - Not yet known: exact venue layout, title, sponsor, income figures. Never invent them. Mark `[CONFIRM]`.
 

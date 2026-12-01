@@ -21,7 +21,9 @@ Every `[CONFIRM]` stays out of public copy until it's filled.
 
 - Name: Belmont Airshow 2027 (from the draft budget) [CONFIRM public name]
 - Date: Saturday 28 August 2027 (agreed). Tickets on sale Monday 11 January 2027.
-- Prices: general admission £39, premiere seating £59 (name TBC), VIP marquee £190.
+- Prices: adult £39 advance (£45 gate), children 5-15 £15, under 5s free,
+  family (2+2) £95, premiere seating £59 (name TBC), VIP marquee £190 (lunch,
+  drinks, reserved parking). Proposed to Belmont 1 Dec 2026.
 - Target audience: 3,000, mixed family.
 - Title: suggested "Belmont Turns Back Time Airshow".
 - Sponsor: to be agreed. Example: Bremont.
