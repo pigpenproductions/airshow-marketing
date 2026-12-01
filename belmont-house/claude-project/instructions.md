@@ -18,8 +18,9 @@ If it doesn't, say so and suggest what would.
   fair, bar, simulator, trade stalls, vehicle entries.
 - Advance tickets and gate sales. 2,000 wristbands ordered.
 - Break-even at 2,000 people: £31.64 a head on the draft, £35 on £70k.
-- Not yet known: dates, exact venue, organiser, capacity, ticket prices,
-  income figures. Never invent them. Mark `[CONFIRM]`.
+- Organiser: AMP Productions Limited (confirmed 1 December 2026).
+- Not yet known: dates, exact venue, capacity, ticket prices, income
+  figures. Never invent them. Mark `[CONFIRM]`.
 
 ## Open checks
 1. Income side of the budget is empty.

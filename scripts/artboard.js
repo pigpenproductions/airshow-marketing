@@ -3,7 +3,7 @@
 // on top so it flies through the type. Output is a 2x JPEG.
 //
 // spec: {
-//   photo, width, height,
+//   photo, width, height,     // photo may be null with `sky`: type on a painted sky
 //   position: '50% 50%',      // object-position for the crop
 //   zoom: 1,                  // extra scale around `position`
 //   shade: 'linear-gradient(...)',
@@ -23,7 +23,7 @@ async function renderArt(page, spec, outFile) {
   const W = spec.width;
   const H = spec.height;
   const tmp = path.join(path.dirname(outFile), `.art-${path.basename(outFile, '.jpg')}.html`);
-  const photoUrl = 'file://' + path.resolve(spec.photo);
+  const photoUrl = spec.photo ? 'file://' + path.resolve(spec.photo) : '';
   const pos = spec.position || '50% 50%';
   const imgStyle = `position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:${pos};transform:scale(${spec.zoom || 1});transform-origin:${pos}`;
 

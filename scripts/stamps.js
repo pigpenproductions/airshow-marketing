@@ -1,8 +1,10 @@
 // Rubber-stamp graphics for aircraft reveals: transparent PNGs.
 //
-//   NODE_PATH=<dir with playwright-core> node scripts/stamps.js
+//   node scripts/stamps.js                       Headcorn
+//   SHOW=belmont-house node scripts/stamps.js    any other show folder
 //
-// Writes assets/stamps/:
+// Wording, code and colours come from the show's config (show.stamps).
+// Writes <show>/assets/stamps/:
 //   declassified-<colour>.png        no file number
 //   declassified-<colour>-01..08.png "AIRCRAFT 01" ... for each reveal
 //   classified-<colour>.png          for teasers before a reveal
@@ -10,13 +12,14 @@
 
 const fs = require('fs');
 const path = require('path');
-const { chromium } = require('playwright-core');
+const { launch } = require('./browser');
+const SHOW = require('../src/show');
 
-const ROOT = path.resolve(__dirname, '..');
-const OUT = path.join(ROOT, 'assets', 'stamps');
+const S = SHOW.show.stamps;
+const OUT = path.join(SHOW.assets, 'stamps');
 const FONTS =
   '<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@700&family=JetBrains+Mono:wght@700&display=swap" rel="stylesheet">';
-const COLOURS = { red: '#D40F0F', white: '#F4F5F8', navy: '#0A1543' };
+const COLOURS = S.colours;
 
 // The stamp is an SVG: a double border, a top line, the big word and a bottom
 // line, tilted, with an ink filter that roughens the edges and knocks out
@@ -64,30 +67,31 @@ async function renderStamp(page, spec, file) {
 }
 
 // 1080x1350 example posts: a blurred teaser with CLASSIFIED, then the sharp
-// reveal with DECLASSIFIED. The aircraft name is a placeholder.
+// reveal with DECLASSIFIED. The aircraft name is a placeholder. With no
+// photo, the post sits on a plain dark background.
 async function renderExample(page, { photo, stamp, blur, label, name, file }) {
-  const img = 'file://' + photo;
+  const bg = photo ? `url('file://${photo}') center/cover` : 'radial-gradient(120% 90% at 70% 20%, #2B3A55 0%, #0B1020 70%)';
   const st = 'file://' + stamp;
   await page.setViewportSize({ width: 1080, height: 1350 });
   await page.goto('file://' + path.join(OUT, '.blank.html'));
   await page.setContent(
     `<!doctype html><html><head>${FONTS}<style>
       html,body{margin:0;width:1080px;height:1350px;overflow:hidden;background:#050A24;font-family:Oswald,sans-serif;color:#F4F5F8}
-      .photo{position:absolute;inset:0;background:url('${img}') center/cover;filter:${blur ? 'blur(26px) brightness(.45)' : 'none'};transform:scale(${blur ? 1.1 : 1})}
+      .photo{position:absolute;inset:0;background:${bg};filter:${blur ? 'blur(26px) brightness(.45)' : 'none'};transform:scale(${blur ? 1.1 : 1})}
       .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,10,36,.75) 0%,rgba(5,10,36,0) 30%,rgba(5,10,36,0) 55%,rgba(5,10,36,.92) 100%)}
       .top{position:absolute;left:56px;top:52px;font:700 22px 'JetBrains Mono',monospace;letter-spacing:.2em}
-      .top b{color:#D40F0F}
+      .top b{color:${COLOURS.red}}
       .stamp{position:absolute;right:40px;top:${blur ? 470 : 150}px;width:${blur ? 1000 : 560}px}
       .name{position:absolute;left:56px;bottom:150px;font-weight:700;font-size:118px;line-height:.9;text-transform:uppercase}
-      .label{position:absolute;left:56px;bottom:395px;font:700 24px 'JetBrains Mono',monospace;letter-spacing:.18em;color:#D40F0F}
+      .label{position:absolute;left:56px;bottom:395px;font:700 24px 'JetBrains Mono',monospace;letter-spacing:.18em;color:${COLOURS.red}}
       .foot{position:absolute;left:56px;right:56px;bottom:56px;display:flex;justify-content:space-between;font:600 26px Oswald;letter-spacing:.12em;text-transform:uppercase}
     </style></head><body>
       <div class="photo"></div><div class="shade"></div>
-      <div class="top">HEADCORN INTERNATIONAL AIRSHOW · <b>HIA27</b></div>
+      <div class="top">${S.exampleTop}</div>
       <img class="stamp" src="${st}">
       ${label ? `<div class="label">${label}</div>` : ''}
       ${name ? `<div class="name">${name}</div>` : ''}
-      <div class="foot"><span>26-27 June 2027 · Kent</span><span>Tickets on sale now</span></div>
+      <div class="foot"><span>${S.exampleFoot[0]}</span><span>${S.exampleFoot[1]}</span></div>
     </body></html>`,
     { waitUntil: 'networkidle' }
   );
@@ -99,25 +103,25 @@ async function renderExample(page, { photo, stamp, blur, label, name, file }) {
 (async () => {
   fs.mkdirSync(OUT, { recursive: true });
   fs.writeFileSync(path.join(OUT, '.blank.html'), '<!doctype html>');
-  const browser = await chromium.launch({ executablePath: '/opt/pw-browsers/chromium' });
+  const browser = await launch();
   const page = await browser.newPage();
-  const top = 'HEADCORN INTERNATIONAL AIRSHOW';
+  const { top, code } = S;
   let n = 0;
   for (const [name, colour] of Object.entries(COLOURS)) {
-    await renderStamp(page, { word: 'DECLASSIFIED', top, bottom: 'HIA27 · CLEARED FOR RELEASE', colour }, path.join(OUT, `declassified-${name}.png`));
-    await renderStamp(page, { word: 'CLASSIFIED', top, bottom: 'HIA27 · EYES ONLY', colour, seed: 5 }, path.join(OUT, `classified-${name}.png`));
+    await renderStamp(page, { word: 'DECLASSIFIED', top, bottom: `${code} · CLEARED FOR RELEASE`, colour }, path.join(OUT, `declassified-${name}.png`));
+    await renderStamp(page, { word: 'CLASSIFIED', top, bottom: `${code} · EYES ONLY`, colour, seed: 5 }, path.join(OUT, `classified-${name}.png`));
     n += 2;
     for (let i = 1; i <= 8; i++) {
       const num = String(i).padStart(2, '0');
       await renderStamp(
         page,
-        { word: 'DECLASSIFIED', top, bottom: `HIA27 · AIRCRAFT ${num} · CLEARED`, colour, seed: 3 + i },
+        { word: 'DECLASSIFIED', top, bottom: `${code} · AIRCRAFT ${num} · CLEARED`, colour, seed: 3 + i },
         path.join(OUT, `declassified-${name}-${num}.png`)
       );
       n += 1;
     }
   }
-  const photo = path.join(ROOT, 'assets', 'photos', 'spitfire-flypast.jpg');
+  const photo = S.examplePhoto ? path.join(SHOW.assets, S.examplePhoto) : null;
   await renderExample(page, { photo, stamp: path.join(OUT, 'classified-red.png'), blur: true, file: path.join(OUT, 'example-teaser.jpg') });
   await renderExample(page, {
     photo, stamp: path.join(OUT, 'declassified-red-01.png'), blur: false,

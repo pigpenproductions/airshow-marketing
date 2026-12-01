@@ -14,6 +14,11 @@ the Headcorn files except the build tools, which are reused, not copied.
 | `budget.csv` | Every line of the 30 Nov draft, with flags |
 | `BUDGET.md` | Summary, what to check, headroom plan, break-even |
 | `TIMELINE.md` | Month-by-month plan, counted back from show day |
+| `CLAUDE.md`, `claude-project/` | Standing rules for Claude (also the `belmont-airshow` skill) |
+| `config.js` | Show name, date line, links, stamp wording. Every unknown is a placeholder |
+| `emails/` | Belmont emails, one file each. Built by the shared email build |
+| `assets/` | Belmont logo (not yet), cleared photos (none yet), reveal stamps |
+| `build/`, `dist/`, `screenshots/` | Build output. Regenerate, don't edit |
 
 ## Facts - fill these in before anything is published
 
@@ -24,7 +29,7 @@ Every `[CONFIRM]` stays out of public copy until it's filled.
 - Venue: Belmont House [CONFIRM which Belmont House. If it's Belmont House and
   Gardens near Faversham, Kent (Throwley, ME13), Headcorn Aerodrome is roughly
   20 miles away and could be the operating base.]
-- Organiser: [CONFIRM - AMP Productions Limited, a new company, or the house]
+- Organiser: AMP Productions Limited (confirmed 1 December 2026)
 - Budget: £70,000 total event budget. Draft costs £63,285.
 - From the draft: two static WWI aircraft, Spitfires, model and battle pyro,
   a firework display, a Spitfire hospitality enclosure, camping, a fun fair,
@@ -52,7 +57,7 @@ the show:
 ## Reusing the Headcorn kit
 
 - **Emails:** the build system at the repo root (`src/`, `scripts/`) works for
-  any show. Add `src/emails/belmont-*.js`, a Belmont config and a Belmont logo.
+  any show. Belmont's config and emails live here. See "Build the kit" below.
   Keep the pre-flight checks: no dashes, no banned words, UTMs on every link.
 - **Contact cleaning:** `scripts/clean_contacts.py` works on any Ticketflex or
   Weeztix export.
@@ -63,3 +68,64 @@ the show:
 - **Mailing list:** Headcorn buyers are not Belmont subscribers. Under PECR,
   soft opt-in only covers the same organiser's similar products. Check who the
   organiser is before emailing the Headcorn list about Belmont.
+
+## Build the kit
+
+The Headcorn scripts and templates at the repo root are shared. `SHOW=belmont-house`
+points them at this folder. From the repo root:
+
+```
+npm install
+npm run belmont:build     # images, HTML, plain text, pre-flight checks
+npm run belmont:shots     # belmont-house/screenshots/ at 600px and 375px, light and dark
+npm run belmont:package   # belmont-house/dist/<slug>-mailchimp.zip and plain text
+npm run belmont:all       # all three
+npm run belmont:stamps    # reveal stamps into belmont-house/assets/stamps/
+```
+
+The build lists every `[CONFIRM ...]` and every CAPITALISED placeholder
+(`WEBSITE_URL`, `SITE_DOMAIN` and so on) still in an email. Don't send while
+any are left. It fails on dashes, emoji, banned words, missing alt text and
+links without UTMs.
+
+### What's built
+
+- **Email 1, welcome** (`emails/belmont-1-welcome.js`). The automatic email to
+  each new website sign-up. Belmont has no list, so this is the first email
+  anyone gets. Type-only hero, no aircraft named, no photo. It promises
+  subscribers hear first about the date, each aircraft and premium places.
+  Keep that promise.
+- **Reveal stamps** (`assets/stamps/`). CLASSIFIED and DECLASSIFIED in three
+  provisional colours, numbered 01-08 for each aircraft announcement, plus two
+  example posts on a plain background. Use them once an operator confirms an
+  aircraft (see `PLAYBOOK.md`, Lineup announcements).
+- **Poster and artboard tools** (`scripts/poster.js`, `scripts/artboard.js`).
+  Used through an email's `art` or `poster` list. They need a cleared photo of
+  an aircraft against open sky for the cut-out effect. None yet.
+
+### Fill these in, in `config.js`
+
+- [ ] Public name (working name: Belmont Airshow).
+- [ ] Date and place line.
+- [ ] Domain and handles: tickets, website, Instagram, Facebook, TikTok.
+- [ ] Logo: `assets/belmont-logo.png`, transparent PNG. Until then a stand-in is drawn.
+- [ ] Brand colours. The stamps use a provisional red, cream and green.
+      The email template keeps Headcorn's dark canvas and red accent for now.
+
+### In the welcome email
+
+- [ ] One true, verified fact about Belmont House. Ideally its wartime story.
+- [ ] Ground show list (draft: pyrotechnics, fireworks, fun fair, camping).
+- [ ] Premium enclosure name and price.
+- [ ] Sender name. (Organiser: AMP Productions Limited, filled in.)
+
+### Mailing list
+
+- Belmont starts with no list. Put the sign-up form on the site the day the
+  show is announced, and send this welcome email from it.
+- **Do not plan any send to the Headcorn list yet.** Under PECR, soft opt-in
+  only covers the same organiser's similar products. The organiser is now
+  confirmed as AMP Productions Limited. Whether that covers Headcorn buyers
+  for Belmont needs a decision from Alex before anyone plans a send.
+- Clean any Belmont ticketing export with `scripts/clean_contacts.py`, with the
+  output outside the repo.

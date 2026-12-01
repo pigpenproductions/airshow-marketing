@@ -1,0 +1,60 @@
+The date, each aircraft and the first tickets. You hear first.
+
+View in browser: *|ARCHIVE|*
+
+----------------------------------------
+
+BELMONT AIRSHOW 2027
+[CONFIRM date]. Belmont House, [CONFIRM place]
+
+----------------------------------------
+
+You're on the list. Belmont Airshow 2027.
+
+BELMONT AIRSHOW 2027
+
+A FLYING DISPLAY AT A COUNTRY HOUSE.
+
+*|IF:FNAME|*Hi *|FNAME|*.*|ELSE:|*Hi there.*|END:IF|*
+
+Thanks for signing up. Belmont Airshow is a new show in the grounds of Belmont House, [CONFIRM place]. The first one is on [CONFIRM date].
+
+[CONFIRM one true fact about Belmont House, verified, ideally its wartime story.]
+
+Aircraft display over the house and park. On the ground: [CONFIRM ground show, from the draft: battle and model pyrotechnics, a firework display, a fun fair, camping].
+
+YOU HEAR FIRST
+The date.
+Each aircraft.
+First tickets.
+
+Each aircraft is announced once its operator confirms it. Premium enclosure places go to this list before anyone else. [CONFIRM premium enclosure name and price]
+
+LINEUP NEWS LANDS HERE FIRST.
+
+Between emails, the build-up is on Instagram and Facebook.
+
+Visit the website: https://WEBSITE_URL/?utm_source=mailchimp&utm_medium=email&utm_campaign=belmont27_welcome&utm_content=band
+
+Follow on Instagram: https://INSTAGRAM_URL?utm_source=mailchimp&utm_medium=email&utm_campaign=belmont27_welcome&utm_content=band_instagram
+
+See you at Belmont.
+
+[CONFIRM sender name], AMP Productions Limited
+
+----------------------------------------
+
+Instagram: https://INSTAGRAM_URL?utm_source=mailchimp&utm_medium=email&utm_campaign=belmont27_welcome&utm_content=footer_instagram
+
+Facebook: https://FACEBOOK_URL?utm_source=mailchimp&utm_medium=email&utm_campaign=belmont27_welcome&utm_content=footer_facebook
+
+TikTok: https://TIKTOK_URL?utm_source=mailchimp&utm_medium=email&utm_campaign=belmont27_welcome&utm_content=footer_tiktok
+
+Website: https://WEBSITE_URL/?utm_source=mailchimp&utm_medium=email&utm_campaign=belmont27_welcome&utm_content=footer_website
+
+You're receiving this because you subscribed or bought tickets from us.
+
+*|LIST:ADDRESSLINE|*
+
+Update preferences: *|UPDATE_PROFILE|*
+Unsubscribe: *|UNSUB|*

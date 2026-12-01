@@ -1,4 +1,4 @@
-// "Bold" HIA27 template: dark canvas, full-bleed artboards, giant type.
+// "Bold" template (built for HIA27, used by every show): dark canvas, full-bleed artboards, giant type.
 // Same rules as src/template.js: tables, inline styles, VML button, mc:edit.
 // Dark in every client by design, so it needs no dark-mode overrides.
 
@@ -135,7 +135,7 @@ const BLOCKS = { art, copy, prices, typewall, band, signoff };
 function header(ctx) {
   const l = ctx.badge;
   return `<tr><td class="px" style="padding:18px ${P}px 18px ${P}px;"><table ${T} width="100%" style="width:100%;"><tr>
-<td valign="middle" width="${l.w}" style="width:${l.w}px;"><a href="${utm(ctx.links.website, ctx.campaign, 'logo')}" target="_blank" style="text-decoration:none;"><img src="${l.src}" width="${l.w}" height="${l.h}" alt="Headcorn International Airshow" style="display:block;width:${l.w}px;height:auto;border:0;font-family:${FB};font-weight:600;font-size:10px;line-height:12px;color:${C.text};" /></a></td>
+<td valign="middle" width="${l.w}" style="width:${l.w}px;"><a href="${utm(ctx.links.website, ctx.campaign, 'logo')}" target="_blank" style="text-decoration:none;"><img src="${l.src}" width="${l.w}" height="${l.h}" alt="${ctx.show.name}" style="display:block;width:${l.w}px;height:auto;border:0;font-family:${FB};font-weight:600;font-size:10px;line-height:12px;color:${C.text};" /></a></td>
 <td valign="middle" align="right" style="text-align:right;font-family:${FB};font-size:12px;line-height:17px;"><a href="*|ARCHIVE|*" target="_blank" style="color:${C.muted};text-decoration:underline;">View in browser</a></td>
 </tr></table></td></tr>`;
 }
@@ -145,7 +145,7 @@ function footer(ctx) {
   const small = (inner, extra = '') => `<p style="margin:0 0 8px 0;font-family:${FB};font-size:12px;line-height:18px;color:${C.muted};${extra}">${inner}</p>`;
   const sep = `<span style="color:${C.rule};">&nbsp;&nbsp;/&nbsp;&nbsp;</span>`;
   return `<tr><td class="px" style="padding:44px ${P}px 40px ${P}px;"><table ${T} width="100%" style="width:100%;"><tr><td style="border-top:1px solid ${C.rule};padding:24px 0 0 0;">
-<p style="margin:0 0 16px 0;font-family:${FB};font-size:14px;line-height:20px;">${link(utm(ctx.links.instagram, ctx.campaign, 'footer_instagram'), 'Instagram')}${sep}${link(utm(ctx.links.facebook, ctx.campaign, 'footer_facebook'), 'Facebook')}${sep}${link(utm(ctx.links.tiktok, ctx.campaign, 'footer_tiktok'), 'TikTok')}${sep}${link(utm(ctx.links.website, ctx.campaign, 'footer_website'), 'headcornairshow.com')}</p>
+<p style="margin:0 0 16px 0;font-family:${FB};font-size:14px;line-height:20px;">${link(utm(ctx.links.instagram, ctx.campaign, 'footer_instagram'), 'Instagram')}${sep}${link(utm(ctx.links.facebook, ctx.campaign, 'footer_facebook'), 'Facebook')}${sep}${link(utm(ctx.links.tiktok, ctx.campaign, 'footer_tiktok'), 'TikTok')}${sep}${link(utm(ctx.links.website, ctx.campaign, 'footer_website'), ctx.show.domain)}</p>
 ${ctx.credits ? small(ctx.credits) : ''}
 ${small("You're receiving this because you subscribed or bought tickets from us.")}
 ${small('*|LIST:ADDRESSLINE|*')}

@@ -271,10 +271,10 @@ function header(ctx) {
   // padding lines the wordmark up with the 24px text column.
   return `<tr><td class="px-head" style="padding:20px ${P}px 0 16px;">
 <table ${T} width="100%" style="width:100%;"><tr>
-<td valign="middle" width="${l.w}" style="width:${l.w}px;"><a href="${utm(ctx.links.website, ctx.campaign, 'logo')}" target="_blank" style="text-decoration:none;"><img class="logo" src="${l.src}" width="${l.w}" height="${l.h}" alt="Headcorn International Airshow" style="display:block;width:${l.w}px;height:auto;border:0;outline:none;text-decoration:none;font-family:${FD};font-weight:900;font-size:22px;line-height:24px;color:${C.red};" /></a></td>
+<td valign="middle" width="${l.w}" style="width:${l.w}px;"><a href="${utm(ctx.links.website, ctx.campaign, 'logo')}" target="_blank" style="text-decoration:none;"><img class="logo" src="${l.src}" width="${l.w}" height="${l.h}" alt="${ctx.show.name}" style="display:block;width:${l.w}px;height:auto;border:0;outline:none;text-decoration:none;font-family:${FD};font-weight:900;font-size:22px;line-height:24px;color:${C.red};" /></a></td>
 <td valign="middle" align="right" style="text-align:right;padding-left:12px;">
-<p class="t-navy head-date" style="margin:0;font-family:${FD};font-weight:800;font-size:26px;line-height:28px;color:${C.navy};white-space:nowrap;mso-line-height-rule:exactly;">26-27 June 2027</p>
-<p class="t-muted" style="margin:2px 0 0 0;font-family:${FB};font-size:13px;line-height:18px;color:${C.muted};">Headcorn Aerodrome, Kent</p>
+<p class="t-navy head-date" style="margin:0;font-family:${FD};font-weight:800;font-size:26px;line-height:28px;color:${C.navy};white-space:nowrap;mso-line-height-rule:exactly;">${ctx.show.dateLine}</p>
+<p class="t-muted" style="margin:2px 0 0 0;font-family:${FB};font-size:13px;line-height:18px;color:${C.muted};">${ctx.show.placeLine}</p>
 </td></tr></table></td></tr>`;
 }
 
@@ -286,7 +286,7 @@ function footer(ctx) {
   const sep = `<span class="t-muted" style="color:${C.rule};">&nbsp;&nbsp;/&nbsp;&nbsp;</span>`;
   return `<tr><td class="px" style="padding:44px ${P}px 36px ${P}px;">
 <table ${T} width="100%" style="width:100%;"><tr><td class="b-rule" style="border-top:1px solid ${C.rule};padding:22px 0 0 0;">
-<p style="margin:0 0 16px 0;font-family:${FB};font-size:14px;line-height:20px;">${link(utm(ctx.links.instagram, ctx.campaign, 'footer_instagram'), 'Instagram')}${sep}${link(utm(ctx.links.facebook, ctx.campaign, 'footer_facebook'), 'Facebook')}${sep}${link(utm(ctx.links.tiktok, ctx.campaign, 'footer_tiktok'), 'TikTok')}${sep}${link(utm(ctx.links.website, ctx.campaign, 'footer_website'), 'headcornairshow.com')}</p>
+<p style="margin:0 0 16px 0;font-family:${FB};font-size:14px;line-height:20px;">${link(utm(ctx.links.instagram, ctx.campaign, 'footer_instagram'), 'Instagram')}${sep}${link(utm(ctx.links.facebook, ctx.campaign, 'footer_facebook'), 'Facebook')}${sep}${link(utm(ctx.links.tiktok, ctx.campaign, 'footer_tiktok'), 'TikTok')}${sep}${link(utm(ctx.links.website, ctx.campaign, 'footer_website'), ctx.show.domain)}</p>
 ${small("You're receiving this because you subscribed or bought tickets from us.")}
 ${small('*|LIST:ADDRESSLINE|*')}
 ${small(`<a class="t-muted" href="*|UPDATE_PROFILE|*" style="color:${C.muted};text-decoration:underline;">Update preferences</a>&nbsp;&nbsp;&nbsp;<a class="t-muted" href="*|UNSUB|*" style="color:${C.muted};text-decoration:underline;">Unsubscribe</a>`, 'margin-bottom:16px;')}
