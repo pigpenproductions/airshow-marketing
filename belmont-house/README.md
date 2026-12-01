@@ -14,7 +14,7 @@ the Headcorn files except the build tools, which are reused, not copied.
 | `budget.csv` | Every line of the 30 Nov draft, with flags |
 | `BUDGET.md` | Summary, what to check, headroom plan, break-even |
 | `TIMELINE.md` | Month-by-month plan, counted back from show day |
-| `instructions.md` | Standing rules for anyone (or any Claude) writing for Belmont |
+| `CLAUDE.md`, `claude-project/` | Standing rules for Claude (also the `belmont-airshow` skill) |
 | `config.js` | Show name, date line, links, stamp wording. Every unknown is a placeholder |
 | `emails/` | Belmont emails, one file each. Built by the shared email build |
 | `assets/` | Belmont logo (not yet), cleared photos (none yet), reveal stamps |
@@ -57,7 +57,7 @@ the show:
 ## Reusing the Headcorn kit
 
 - **Emails:** the build system at the repo root (`src/`, `scripts/`) works for
-  any show. Add `src/emails/belmont-*.js`, a Belmont config and a Belmont logo.
+  any show. Belmont's config and emails live here. See "Build the kit" below.
   Keep the pre-flight checks: no dashes, no banned words, UTMs on every link.
 - **Contact cleaning:** `scripts/clean_contacts.py` works on any Ticketflex or
   Weeztix export.

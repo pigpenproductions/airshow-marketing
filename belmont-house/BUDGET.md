@@ -71,11 +71,3 @@ income line working, not tickets alone.
 - **Gate sales:** Belmont sells on the gate, which Headcorn doesn't. Keep the
   gate price above the advance price, so people buy before checking the
   forecast.
-
-## Income model (1 December 2026)
-
-First version in `income-model/` (`INCOME.md`, `income.csv`, `model.py`).
-Every income figure is a guess. At 2,000 people the show is about £23,000
-short of the £70,000 budget. Break-even is about 3,250 people at a £28
-advance adult ticket, net of VAT. The six checks above are answered in
-`INCOME.md`.
