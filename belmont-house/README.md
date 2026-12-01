@@ -29,7 +29,7 @@ Every `[CONFIRM]` stays out of public copy until it's filled.
 - Venue: Belmont House [CONFIRM which Belmont House. If it's Belmont House and
   Gardens near Faversham, Kent (Throwley, ME13), Headcorn Aerodrome is roughly
   20 miles away and could be the operating base.]
-- Organiser: [CONFIRM - AMP Productions Limited, a new company, or the house]
+- Organiser: AMP Productions Limited (confirmed 1 December 2026)
 - Budget: £70,000 total event budget. Draft costs £63,285.
 - From the draft: two static WWI aircraft, Spitfires, model and battle pyro,
   a firework display, a Spitfire hospitality enclosure, camping, a fun fair,
@@ -117,14 +117,15 @@ links without UTMs.
 - [ ] One true, verified fact about Belmont House. Ideally its wartime story.
 - [ ] Ground show list (draft: pyrotechnics, fireworks, fun fair, camping).
 - [ ] Premium enclosure name and price.
-- [ ] Sender name and organiser.
+- [ ] Sender name. (Organiser: AMP Productions Limited, filled in.)
 
 ### Mailing list
 
 - Belmont starts with no list. Put the sign-up form on the site the day the
   show is announced, and send this welcome email from it.
-- **Do not plan any send to the Headcorn list.** Under PECR, soft opt-in only
-  covers the same organiser's similar products. Until the organising company
-  is confirmed, Headcorn buyers are not Belmont contacts.
+- **Do not plan any send to the Headcorn list yet.** Under PECR, soft opt-in
+  only covers the same organiser's similar products. The organiser is now
+  confirmed as AMP Productions Limited. Whether that covers Headcorn buyers
+  for Belmont needs a decision from Alex before anyone plans a send.
 - Clean any Belmont ticketing export with `scripts/clean_contacts.py`, with the
   output outside the repo.

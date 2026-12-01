@@ -2,8 +2,9 @@
 // website form (Mailchimp: Automations > Welcome new subscribers). Bold template.
 //
 // Belmont has no list yet. Everyone who gets this signed up for Belmont
-// themselves, so it meets PECR. It is NOT for the Headcorn list: whether that
-// list can hear about Belmont depends on which company organises the show.
+// themselves, so it meets PECR. It is NOT for the Headcorn list. The organiser
+// is AMP Productions Limited (confirmed 1 Dec 2026). Whether Headcorn buyers
+// can hear about Belmont under soft opt-in is a separate decision for Alex.
 //
 // No aircraft are named: none is confirmed by an operator yet. No photo: none
 // is cleared for Belmont. Swap the painted sky for an operator media-pack
@@ -70,6 +71,6 @@ module.exports = {
       utmContent: 'band',
       secondary: { label: 'Follow on Instagram', link: 'instagram', utmContent: 'band_instagram' },
     },
-    { type: 'signoff', lines: ['See you at Belmont.'], name: '[CONFIRM sender name]', title: '[CONFIRM organiser]' },
+    { type: 'signoff', lines: ['See you at Belmont.'], name: '[CONFIRM sender name]', title: 'AMP Productions Limited' },
   ],
 };

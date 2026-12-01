@@ -16,7 +16,7 @@ module.exports = {
     assetPrefix: 'belmont',
     standinWordmark: ['BELMONT', 'AIRSHOW', '2027'],
     // Screenshots only. Mailchimp fills *|LIST:ADDRESSLINE|* from the audience settings.
-    previewAddress: '[CONFIRM organiser], [list address line]',
+    previewAddress: 'AMP Productions Limited, [list address line]', // organiser confirmed 1 Dec 2026
     stamps: {
       top: 'BELMONT AIRSHOW',
       code: 'BELMONT 27',
