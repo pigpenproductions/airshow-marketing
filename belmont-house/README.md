@@ -1,7 +1,7 @@
 # Belmont House Airshow
 
 New project, started 30 November 2026. Budget: **£70,000**. Draft costs:
-**£63,285** (30 November 2026), leaving £6,715 headroom. See `BUDGET.md`.
+**£63,545** (30 November 2026), leaving £6,455 headroom. See `BUDGET.md`.
 
 This folder carries everything learned from the Headcorn International Airshow
 (HIA26 and the HIA27 campaign) into the new show. Nothing here is shared with
@@ -21,7 +21,7 @@ Every `[CONFIRM]` stays out of public copy until it's filled.
 
 - Name: Belmont Airshow 2027 (from the draft budget) [CONFIRM public name]
 - Date: Saturday 28 August 2027 (agreed). Tickets on sale Monday 11 January 2027.
-- Prices: standard £39, premiere seating £59, VIP marquee £190.
+- Prices: general admission £39, premiere seating £59 (name TBC), VIP marquee £190.
 - Target audience: 3,000, mixed family.
 - Title: to be agreed. Suggestion: "Belmont Airshow Turns Back Time".
 - Sponsor: to be agreed. Example: Bremont.
@@ -29,12 +29,12 @@ Every `[CONFIRM]` stays out of public copy until it's filled.
   Gardens near Faversham, Kent (Throwley, ME13), Headcorn Aerodrome is roughly
   20 miles away and could be the operating base.]
 - Organiser: A.M.P. Productions Limited.
-- Budget: £70,000 total event budget. Draft costs £63,285.
+- Budget: £70,000 total event budget. Draft costs £63,545.
 - From the draft: two static WWI aircraft, Spitfires, model and battle pyro,
-  a firework display, a Spitfire hospitality enclosure, camping, a fun fair,
+  a firework display, a VIP marquee, camping, a fun fair,
   a bar, a simulator, trade stalls and vehicle entries. Gate sales as well as
   advance tickets.
-- Capacity: target 3,000. The draft budget orders only 2,000 wristbands.
+- Capacity: target 3,000. Wristbands budgeted for 3,000.
 - Ticketing: [CONFIRM - Ticketflex or Weeztix, as at Headcorn]
 - Website and socials: [CONFIRM domain and handles. Register them now.]
 
@@ -47,7 +47,7 @@ the show:
   No arrivals day, no taxiing past the crowd, no Fighter Row on the flightline.
 - The ground show, the house and the gardens carry the day between displays.
   Plan for a 3-4 hour flying window, not 6.
-- Premium is the Spitfire enclosure. Mustang Lounge sold out at Headcorn - the
+- Premium is the VIP marquee (£190), with premiere seating (£59, name TBC) between it and general admission. Mustang Lounge sold out at Headcorn - the
   same buyers will pay for this. The draft has no cost against it yet.
 - Permissions: a flying display needs CAA permission under CAP 403, a Flying
   Display Director, and a display line agreed with the house. Start this first.

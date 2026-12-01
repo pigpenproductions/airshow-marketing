@@ -15,24 +15,24 @@ Source: the draft budget dated 30 November 2026 (net figures). Every line is in
 | Hospitality | 3,400 | 5% |
 | Toilets and showers | 2,880 | 5% |
 | Display costs | 1,450 | 2% |
-| Admin | 1,220 | 2% |
-| **Draft total** | **63,285** | |
-| Headroom to the £70,000 budget | 6,715 | |
+| Admin | 1,480 | 2% |
+| **Draft total** | **63,545** | |
+| Headroom to the £70,000 budget | 6,455 | |
 
-## Recommendation: use the £6,715 headroom like this
+## Recommendation: use the £6,455 headroom like this
 
 | Line | £ | Why |
 |---|---:|---|
 | Contingency | 5,000 | The draft has none. Weather costs money: matting, extra stewards, refunds. |
 | Photography and video | 1,000 | Not in the draft. Too little coverage was Headcorn's 2026 lesson. Two photographers and a videographer make next year's marketing. |
-| Unallocated | 715 | Hold for the Spitfire enclosure quote. |
+| Unallocated | 455 | Hold for the VIP marquee hospitality quote. |
 
 ## Check before the next version
 
 1. **The income side is empty.** That's the most important gap. Fill in a
    figure for every line: advance sales, gate, trade stalls, catering, fun
    fair, bar, programme, simulator, camping.
-2. **Spitfire enclosure hospitality has no cost.** It's the premium product.
+2. **VIP marquee hospitality has no cost.** It's the premium product.
    Headcorn's Mustang Lounge sold out, so price it properly and cost the
    catering.
 3. **Insurance and radios may be counted twice.** There's a £1,525
@@ -41,8 +41,7 @@ Source: the draft budget dated 30 November 2026 (net figures). Every line is in
 4. **Commentator at £150 looks low.** The commentator makes the displays
    make sense to a family crowd. Confirm it's the full fee.
 5. **Spitfires £15,000.** Confirm this includes positioning and fuel.
-6. **2,000 wristbands.** If that's the capacity, see break-even below. If
-   the show runs two days or has camping, order more.
+6. **Wristbands** now budgeted for 3,000 (£780), matching the target.
 7. **Fireworks and pyro.** Check they're covered by the insurance.
 8. **Card and ticketing fees** aren't shown. Pass them to the buyer, as
    Headcorn does, or add a line.
@@ -51,7 +50,7 @@ Source: the draft budget dated 30 November 2026 (net figures). Every line is in
 
 | Spend to cover | Per head at 2,000 people | Per head at 3,000 people |
 |---|---:|---:|
-| Draft, £63,285 | £31.64 | £21.10 |
+| Draft, £63,545 | £31.77 | £21.18 |
 | Full budget, £70,000 | £35.00 | £23.33 |
 
 Every pound from trade stalls, catering, the bar, the fun fair and camping
