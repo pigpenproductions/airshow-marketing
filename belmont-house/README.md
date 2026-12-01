@@ -20,17 +20,21 @@ the Headcorn files except the build tools, which are reused, not copied.
 Every `[CONFIRM]` stays out of public copy until it's filled.
 
 - Name: Belmont Airshow 2027 (from the draft budget) [CONFIRM public name]
-- Dates: [CONFIRM]
+- Date: Saturday 28 August 2027 (agreed). Tickets on sale Monday 11 January 2027.
+- Prices: standard £39, premiere seating £59, VIP marquee £190.
+- Target audience: 3,000, mixed family.
+- Title: to be agreed. Suggestion: "Belmont Airshow Turns Back Time".
+- Sponsor: to be agreed. Example: Bremont.
 - Venue: Belmont House [CONFIRM which Belmont House. If it's Belmont House and
   Gardens near Faversham, Kent (Throwley, ME13), Headcorn Aerodrome is roughly
   20 miles away and could be the operating base.]
-- Organiser: [CONFIRM - AMP Productions Limited, a new company, or the house]
+- Organiser: A.M.P. Productions Limited.
 - Budget: £70,000 total event budget. Draft costs £63,285.
 - From the draft: two static WWI aircraft, Spitfires, model and battle pyro,
   a firework display, a Spitfire hospitality enclosure, camping, a fun fair,
   a bar, a simulator, trade stalls and vehicle entries. Gate sales as well as
   advance tickets.
-- Capacity: [CONFIRM - the draft orders 2,000 wristbands]
+- Capacity: target 3,000. The draft budget orders only 2,000 wristbands.
 - Ticketing: [CONFIRM - Ticketflex or Weeztix, as at Headcorn]
 - Website and socials: [CONFIRM domain and handles. Register them now.]
 

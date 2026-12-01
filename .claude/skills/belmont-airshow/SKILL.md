@@ -23,8 +23,10 @@ If it doesn't, say so and suggest what would.
   fair, bar, simulator, trade stalls, vehicle entries.
 - Advance tickets and gate sales. 2,000 wristbands ordered.
 - Break-even at 2,000 people: £31.64 a head on the draft, £35 on £70k.
-- Not yet known: dates, exact venue, organiser, capacity, ticket prices,
-  income figures. Never invent them. Mark `[CONFIRM]`.
+- Date: Saturday 28 August 2027. On sale Monday 11 January 2027.
+- Prices: standard £39, premiere seating £59, VIP marquee £190.
+- Target 3,000, mixed family. Organiser: A.M.P. Productions Limited.
+- Not yet known: exact venue layout, title, sponsor, income figures. Never invent them. Mark `[CONFIRM]`.
 
 ## Open checks
 1. Income side of the budget is empty.
