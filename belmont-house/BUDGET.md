@@ -107,6 +107,6 @@ Break-even is roughly 1,600 people.
 **Risks:**
 - VIP is 27% of ticket income on a first-year show at £190. Headcorn sold
   about 265 a day at £140 against 400 places. If Belmont sells 100 VIP,
-  profit drops by about £13,000.
+  profit drops by about £12,000.
 - Expenditure is now £69,660, so only £340 is left under £70k. The
   £5,000 contingency and £1,000 media team proposed earlier no longer fit.
