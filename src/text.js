@@ -70,7 +70,7 @@ function renderText(email, ctx) {
     `${email.preheader}`,
     'View in browser: *|ARCHIVE|*',
     rule,
-    'HEADCORN INTERNATIONAL AIRSHOW\n26-27 June 2027. Headcorn Aerodrome, Kent',
+    ctx.show.textHeader,
     rule,
     ...email.blocks.map((b) => BLOCKS[b.type](b, ctx)).filter(Boolean),
     rule,

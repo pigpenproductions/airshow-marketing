@@ -4,14 +4,13 @@
 const fs = require('fs');
 const path = require('path');
 const juice = require('juice');
-const config = require('../src/config');
-const emails = require('../src/emails');
+const SHOW = require('../src/show');
+const { config, emails, show } = SHOW;
 const { render } = require('../src/template');
 const { render: renderBold } = require('../src/template-bold');
 const { renderText } = require('../src/text');
 
-const ROOT = path.join(__dirname, '..');
-const OUT = path.join(ROOT, 'build');
+const OUT = SHOW.build;
 const GMAIL_CLIP = 102 * 1024; // Gmail clips at ~102KB
 
 const { manifest, warnings: assetWarnings } = JSON.parse(fs.readFileSync(path.join(OUT, 'assets', 'manifest.json'), 'utf8'));
@@ -22,9 +21,9 @@ const img = (key) => {
   return { ...m, src: config.imageUrls[key] || `assets/${m.file}`, hosted: Boolean(config.imageUrls[key]) };
 };
 
-const BANNED = [/iconic/i, /unforgettable/i, /don.t miss out/i, /\belevate/i, /\bseamless/i, /\bunleash/i];
+const BANNED = [/iconic/i, /unforgettable/i, /don.t miss out/i, /\belevate/i, /\bseamless/i, /\bunleash/i, /world.class/i, /best in the uk/i, /\bbiggest\b/i];
 
-function check(slug, html, text) {
+function check(email, html, text) {
   const errors = [];
   const warns = [];
   const bytes = Buffer.byteLength(html);
@@ -46,12 +45,15 @@ function check(slug, html, text) {
     if (href.startsWith('*|')) continue;
     if (!href.includes('utm_source=mailchimp')) errors.push(`Link without UTMs: ${href}`);
   }
-  for (const ph of ['TICKET_URL', 'GIFT_URL', 'INSTAGRAM_URL', 'FACEBOOK_URL', 'TIKTOK_URL', 'PHOTO_CREDIT']) {
+  for (const ph of ['TICKET_URL', 'GIFT_URL', 'WEBSITE_URL', 'SITE_DOMAIN', 'INSTAGRAM_URL', 'FACEBOOK_URL', 'TIKTOK_URL', 'PHOTO_CREDIT']) {
     if (html.includes(ph)) warns.push(`Placeholder still in email: ${ph}`);
   }
+  // [CONFIRM ...] facts, in the copy or baked into an artboard image.
+  const confirms = new Set([...(html + text + JSON.stringify(email.art || [])).matchAll(/\[CONFIRM[^\]]*\]/g)].map((m) => m[0]));
+  confirms.forEach((c) => warns.push(`Unconfirmed fact still in email: ${c}`));
   for (const m of html.matchAll(/src="([^"]+)"/g)) {
     if (!/^https:\/\//.test(m[1])) {
-      warns.push('Images use local paths: import dist/<slug>-mailchimp.zip, or set imageUrls in src/config.js to paste HTML.');
+      warns.push(`Images use local paths: import dist/<slug>-mailchimp.zip, or set imageUrls in ${SHOW.id === 'headcorn' ? 'src' : SHOW.id}/config.js to paste HTML.`);
       break;
     }
   }
@@ -61,7 +63,7 @@ function check(slug, html, text) {
 function main() {
   let failed = false;
   for (const email of emails) {
-    const ctx = { links: config.links, logo: img('logo'), hero: email.hero ? { ...img(email.hero.key), alt: email.hero.alt, credit: email.hero.credit } : null,
+    const ctx = { show, links: config.links, logo: img('logo'), hero: email.hero ? { ...img(email.hero.key), alt: email.hero.alt, credit: email.hero.credit } : null,
       poster: email.poster ? { ...img(email.poster.key), alt: email.poster.alt, credit: email.poster.credit } : null,
       badge: email.template === 'bold' ? img('badge') : null,
       art: Object.fromEntries((email.art || []).map((a) => [a.key, { ...img(a.key), alt: a.alt, credit: a.credit }])),
@@ -75,8 +77,8 @@ function main() {
     fs.writeFileSync(path.join(OUT, `${email.slug}.html`), html);
     fs.writeFileSync(path.join(OUT, `${email.slug}.txt`), text);
 
-    const { errors, warns, bytes, edits } = check(email.slug, html, text);
-    console.log(`\n${email.slug}  ${(bytes / 1024).toFixed(1)}KB  subject: "${email.subject}"`);
+    const { errors, warns, bytes, edits } = check(email, html, text);
+    console.log(`\n${SHOW.id}/${email.slug}  ${(bytes / 1024).toFixed(1)}KB  subject: "${email.subject}"`);
     console.log(`  mc:edit regions: ${edits.join(', ')}`);
     [...assetWarnings.filter((w) => w.includes(email.slug) || !w.includes('email-')), ...warns].forEach((w) => console.log(`  ! ${w}`));
     errors.forEach((e) => console.log(`  x ${e}`));

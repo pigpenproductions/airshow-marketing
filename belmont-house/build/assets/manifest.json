@@ -1,0 +1,23 @@
+{
+  "manifest": {
+    "logo": {
+      "file": "belmont-logo-plate.png",
+      "w": 108,
+      "h": 67,
+      "standin": true
+    },
+    "badge": {
+      "file": "belmont-badge.png",
+      "w": 64,
+      "h": 64
+    },
+    "art_bw_hero": {
+      "file": "art_bw_hero.jpg",
+      "w": 600,
+      "h": 640
+    }
+  },
+  "warnings": [
+    "assets/belmont-logo.png not found. Using a STAND-IN wordmark. Add the real logo before sending."
+  ]
+}

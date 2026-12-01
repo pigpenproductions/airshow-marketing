@@ -1,13 +1,19 @@
 {
   "name": "hia27-email",
   "version": "1.0.0",
-  "description": "HIA27 Mailchimp emails",
+  "description": "Airshow marketing emails and graphics (Headcorn, Belmont)",
   "scripts": {
     "assets": "node scripts/assets.js",
     "build": "node scripts/assets.js && node scripts/build.js",
     "shots": "node scripts/screenshots.js",
     "all": "npm run build && npm run shots && npm run package",
-    "package": "node scripts/package.js"
+    "package": "node scripts/package.js",
+    "stamps": "node scripts/stamps.js",
+    "belmont:build": "SHOW=belmont-house npm run build",
+    "belmont:shots": "SHOW=belmont-house npm run shots",
+    "belmont:package": "SHOW=belmont-house npm run package",
+    "belmont:all": "SHOW=belmont-house npm run all",
+    "belmont:stamps": "SHOW=belmont-house node scripts/stamps.js"
   },
   "repository": {
     "type": "git",

@@ -11,11 +11,12 @@ const path = require('path');
 const { launch } = require('./browser');
 const { makePoster } = require('./poster');
 const { renderArt } = require('./artboard');
-const emails = require('../src/emails');
+const SHOW = require('../src/show');
 
-const ROOT = path.join(__dirname, '..');
-const SRC = path.join(ROOT, 'assets');
-const OUT = path.join(ROOT, 'build', 'assets');
+const { emails, show } = SHOW;
+const SRC = SHOW.assets;
+const OUT = path.join(SHOW.build, 'assets');
+const P = show.assetPrefix;
 
 const LOGO_W = 92; // displayed logo width (the logo is a round badge)
 const BADGE_W = 64;
@@ -42,16 +43,17 @@ async function main() {
   const page = await browser.newPage({ deviceScaleFactor: 2, viewport: { width: 1400, height: 1000 } });
 
   // ---- logo ----
-  let logoFile = path.join(SRC, 'hia-logo.png');
+  let logoFile = path.join(SRC, show.logo);
+  const [w1, w2, w3] = show.standinWordmark;
   if (!fs.existsSync(logoFile)) {
-    warnings.push('assets/hia-logo.png not found. Using a STAND-IN wordmark. Add the real logo before sending.');
-    logoFile = path.join(OUT, 'hia-logo-standin.png');
+    warnings.push(`assets/${show.logo} not found. Using a STAND-IN wordmark. Add the real logo before sending.`);
+    logoFile = path.join(OUT, `${P}-logo-standin.png`);
     await shoot(
       page,
       `<div id="w" style="display:inline-block;padding:2px;font-family:'Big Shoulders Display';line-height:1">
-        <div style="font-weight:900;font-size:64px;line-height:52px;color:#D40F0F;letter-spacing:0.01em">HEADCORN</div>
-        <div style="font-weight:900;font-size:15.5px;line-height:20px;color:#0A1543;letter-spacing:0.36em;padding:1px 0 0 2px">INTERNATIONAL</div>
-        <div style="font-weight:900;font-size:64px;line-height:52px;color:#D40F0F;letter-spacing:0.01em">AIRSHOW</div>
+        <div style="font-weight:900;font-size:64px;line-height:52px;color:#D40F0F;letter-spacing:0.01em">${w1}</div>
+        <div style="font-weight:900;font-size:15.5px;line-height:20px;color:#0A1543;letter-spacing:0.36em;padding:1px 0 0 2px">${w2}</div>
+        <div style="font-weight:900;font-size:64px;line-height:52px;color:#D40F0F;letter-spacing:0.01em">${w3}</div>
       </div>`,
       '#w',
       logoFile
@@ -65,18 +67,18 @@ async function main() {
     page,
     `<div id="p" style="display:inline-block;padding:${PLATE_PAD}px;background:#FBFBFC;border-radius:10px"><img src="${logoUri}" style="display:block;width:${LOGO_W}px;height:${logoH}px"></div>`,
     '#p',
-    path.join(OUT, 'hia-logo-plate.png')
+    path.join(OUT, `${P}-logo-plate.png`)
   );
-  manifest.logo = { file: 'hia-logo-plate.png', w: LOGO_W + PLATE_PAD * 2, h: logoH + PLATE_PAD * 2, standin: !fs.existsSync(path.join(SRC, 'hia-logo.png')) };
+  manifest.logo = { file: `${P}-logo-plate.png`, w: LOGO_W + PLATE_PAD * 2, h: logoH + PLATE_PAD * 2, standin: !fs.existsSync(path.join(SRC, show.logo)) };
 
   // ---- badge (round logo on a white disc) ----
   await shoot(
     page,
     `<div id="b" style="width:${BADGE_W}px;height:${BADGE_W}px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center"><img src="${logoUri}" style="width:${BADGE_W - 4}px;height:${BADGE_W - 4}px"></div>`,
     '#b',
-    path.join(OUT, 'hia-badge.png')
+    path.join(OUT, `${P}-badge.png`)
   );
-  manifest.badge = { file: 'hia-badge.png', w: BADGE_W, h: BADGE_W };
+  manifest.badge = { file: `${P}-badge.png`, w: BADGE_W, h: BADGE_W };
 
   // ---- artboards ----
   for (const email of emails) {
@@ -133,7 +135,7 @@ async function main() {
   await browser.close();
   fs.writeFileSync(path.join(OUT, 'manifest.json'), JSON.stringify({ manifest, warnings }, null, 2));
   warnings.forEach((w) => console.warn(`  ! ${w}`));
-  console.log(`assets: wrote ${Object.keys(manifest).length} images to build/assets`);
+  console.log(`assets: wrote ${Object.keys(manifest).length} images to ${path.relative(SHOW.root, OUT)}`);
 }
 
 main().catch((e) => {

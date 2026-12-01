@@ -7,11 +7,11 @@
 const fs = require('fs');
 const path = require('path');
 const AdmZip = require('adm-zip');
-const emails = require('../src/emails');
+const SHOW = require('../src/show');
 
-const ROOT = path.join(__dirname, '..');
-const BUILD = path.join(ROOT, 'build');
-const DIST = path.join(ROOT, 'dist');
+const { emails } = SHOW;
+const BUILD = SHOW.build;
+const DIST = SHOW.dist;
 const only = process.argv[2];
 
 fs.mkdirSync(DIST, { recursive: true });
@@ -29,6 +29,6 @@ for (const email of emails.filter((e) => !only || e.slug === only)) {
   zip.writeZip(out);
   fs.copyFileSync(path.join(BUILD, `${email.slug}.txt`), path.join(DIST, `${email.slug}-plain-text.txt`));
   const kb = (fs.statSync(out).size / 1024).toFixed(0);
-  console.log(`  dist/${path.basename(out)}  ${kb}KB  (${used.size} images)`);
+  console.log(`  ${path.relative(SHOW.root, out)}  ${kb}KB  (${used.size} images)`);
   if (/src="https?:/.test(html)) console.log('    note: some images already use hosted URLs from src/config.js');
 }

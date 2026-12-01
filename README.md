@@ -12,6 +12,13 @@ ghost tables and `mc:edit` regions come out exactly as written.
 
 Email 2 (premium early-bird) is not built yet.
 
+## Other shows
+
+The build, stamps and poster tools work for any show. Each show has its own
+folder with `config.js`, `emails/` and `assets/`, and its own output. Run any
+script with `SHOW=<folder>`. Belmont Airshow 2027 lives in `belmont-house/`:
+`npm run belmont:build`, `npm run belmont:stamps`. See `belmont-house/README.md`.
+
 ## Get it into Mailchimp
 
 Each email ships as a zip in `dist/`, ready for Mailchimp's zip import:

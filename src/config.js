@@ -2,6 +2,28 @@
 // Anything still set to a CAPITALISED placeholder is listed by the build as a warning.
 
 module.exports = {
+  // Who the emails and graphics speak for. Other shows set the same fields
+  // in their own config.js (see belmont-house/config.js).
+  show: {
+    name: 'Headcorn International Airshow', // logo alt text
+    textHeader: 'HEADCORN INTERNATIONAL AIRSHOW\n26-27 June 2027. Headcorn Aerodrome, Kent',
+    dateLine: '26-27 June 2027',
+    placeLine: 'Headcorn Aerodrome, Kent',
+    domain: 'headcornairshow.com', // footer link text
+    logo: 'hia-logo.png', // in assets/
+    assetPrefix: 'hia', // build/assets/<prefix>-logo-plate.png, <prefix>-badge.png
+    standinWordmark: ['HEADCORN', 'INTERNATIONAL', 'AIRSHOW'],
+    previewAddress: 'AMP Productions Limited, [list address line]',
+    stamps: {
+      top: 'HEADCORN INTERNATIONAL AIRSHOW',
+      code: 'HIA27',
+      colours: { red: '#D40F0F', white: '#F4F5F8', navy: '#0A1543' },
+      examplePhoto: 'photos/spitfire-flypast.jpg', // in assets/, or null for a plain background
+      exampleTop: 'HEADCORN INTERNATIONAL AIRSHOW · <b>HIA27</b>',
+      exampleFoot: ['26-27 June 2027 · Kent', 'Tickets on sale now'],
+    },
+  },
+
   links: {
     tickets: 'https://headcornairshow.com/tickets',
     website: 'https://headcornairshow.com/',

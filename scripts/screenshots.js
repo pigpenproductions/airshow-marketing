@@ -5,10 +5,11 @@
 const fs = require('fs');
 const path = require('path');
 const { launch } = require('./browser');
-const emails = require('../src/emails');
+const SHOW = require('../src/show');
 
-const ROOT = path.join(__dirname, '..');
-const OUT = path.join(ROOT, 'screenshots');
+const { emails } = SHOW;
+const BUILD = SHOW.build;
+const OUT = SHOW.screenshots;
 
 async function main() {
   const only = process.argv[2];
@@ -17,14 +18,14 @@ async function main() {
   for (const email of emails.filter((e) => !only || e.slug === only)) {
     // Preview copy with merge tags filled the way Mailchimp would for a
     // subscriber with no first name. The built file itself is untouched.
-    const preview = path.join(ROOT, 'build', `.preview-${email.slug}.html`);
+    const preview = path.join(BUILD, `.preview-${email.slug}.html`);
     fs.writeFileSync(
       preview,
       fs
-        .readFileSync(path.join(ROOT, 'build', `${email.slug}.html`), 'utf8')
+        .readFileSync(path.join(BUILD, `${email.slug}.html`), 'utf8')
         .replace(/\*\|IF:FNAME\|\*.*?\*\|ELSE:\|\*(.*?)\*\|END:IF\|\*/g, '$1')
         .replace(/\*\|IF:REWARDS\|\*[\s\S]*?\*\|END:IF\|\*/g, '')
-        .replace('*|LIST:ADDRESSLINE|*', 'AMP Productions Limited, [list address line]')
+        .replace('*|LIST:ADDRESSLINE|*', SHOW.show.previewAddress)
     );
     const url = 'file://' + preview;
     const runs = [
@@ -39,12 +40,12 @@ async function main() {
       await page.evaluate(() => document.fonts.ready);
       const name = `${email.slug}-${r.width}-${r.scheme}${r.imagesOff ? '-images-off' : ''}.png`;
       await page.screenshot({ path: path.join(OUT, name), fullPage: true });
-      console.log(`  screenshots/${name}`);
+      console.log(`  ${path.relative(SHOW.root, path.join(OUT, name))}`);
       await ctx.close();
     }
   }
   await browser.close();
-  for (const f of fs.readdirSync(path.join(ROOT, 'build'))) if (f.startsWith('.preview-')) fs.unlinkSync(path.join(ROOT, 'build', f));
+  for (const f of fs.readdirSync(BUILD)) if (f.startsWith('.preview-')) fs.unlinkSync(path.join(BUILD, f));
 }
 
 main().catch((e) => {
