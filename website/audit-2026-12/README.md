@@ -4,7 +4,7 @@ I crawled all 29 URLs in the sitemap, rendered each one on a 390px phone and a
 1280px desktop, clicked through every outbound booking link, and read the
 live Weeztix and Ticketflex shops. Screenshots are in this folder.
 
-**Short version.** The SEO groundwork from October is in and mostly right.
+**Short version.** The Framer Agent version of these fixes is `website/framer-agent-fix-prompt.md`. The SEO groundwork from October is in and mostly right.
 Titles, meta descriptions, one visible H1 on the main pages, event structured
 data and alt text on the hero are done. What's wrong now is mostly **sales
 plumbing and stale content**: a dead booking link, a broken shop, a price that
@@ -36,8 +36,7 @@ can make the changes while you watch.
   `/futures` and `/arrivals`, and the event structured data. The tickets page
   and `/arrivals` say £10.
 - Advertising a price you don't charge is a Trading Standards problem.
-- **Fix:** decide which is right. If it's £10, change every £7.50 to £10 (list
-  below). If it's £7.50, change the Weeztix product.
+- **Confirmed: £10.** Change every £7.50 to £10:
   - `/futures` body: "tickets are available for just £7.50" > "tickets are £10".
   - `/futures` and `/arrivals` meta description: "£10, free for veterans."
   - Home page structured data, `subEvent` > `offers` > `"price": "10.00"`.
@@ -89,7 +88,7 @@ The P-47 Thunderbolt "Nellie B" is on `/confirmed-aircraft`, but:
   > Join us on Friday 25 June 2027 for Futures & Arrivals Day, the day before
   > the Headcorn International Airshow. Watch the display aircraft fly in,
   > see the rehearsals, and meet the people behind the show. Schoolchildren and
-  > veterans come free. Everyone else is £10. [Match whatever you decided in item 2.]
+  > veterans come free. Everyone else is £10.
 
   FAQ answer: "Friday 25 June 2027, the day before the airshow weekend."
 - Rename "Schools & Seniors Day" to "Futures & Arrivals Day" everywhere. Remove
@@ -155,7 +154,7 @@ Families are the core General Admission buyer. The tickets page only says
 
 Put this table on `/tickets` under the General Admission card, and on
 `/general-admission` above the Weeztix widget. Add one line saying what a
-Family ticket covers. [CONFIRM: 2 adults and 2 children?] Add the booking fee
+Family ticket covers: 2 adults and 2 children. Add the booking fee
 if you don't absorb it (item 3). The ticket finder can now show totals too.
 
 ### 11. Cut the home page sign-up form from 9 fields to 1
@@ -202,8 +201,8 @@ as desktop. If you keep the two questions, write real answers:
 - It's just a form. There's no email, phone or address, and no company details.
 - **Fix:** under the form add the show email, the address (Headcorn Aerodrome,
   Shenley Road, Headcorn, Ashford, Kent TN27 9HX), and "Headcorn International
-  Airshow is run by AMP Productions Limited, company number [CONFIRM],
-  registered office [CONFIRM]". UK companies must show their number and
+  Airshow is run by AMP Productions Limited, company number 03313412,
+  registered office Glassenbury Hill Farm, Glassenbury Road, Cranbrook, Kent TN17 2QF". UK companies must show their number and
   registered office on their website. Put the same line in the footer and the
   Terms.
 
