@@ -163,3 +163,42 @@ Select a layer and open **Effects** in the right-hand panel. Framer renames thes
 - **Use the AI only for writing:** a page's copy, an FAQ answer, alt text. Paste in the facts block from `astra-prompt.md` every time so it doesn't invent anything.
 - Claude in Chrome is the most expensive option of all: it screenshots and clicks its way through every step. Keep it for checking a finished page, not building one.
 - **Bring new pieces back here.** If you want another bespoke section (a lineup reveal with a "declassified" stamp, an interactive ticket picker, a live weather and runway strip for show week), ask me for it as a code component like these three. I build and test it here, and you paste it in.
+
+---
+
+## FuturesDay: the whole /futures page (December 2026)
+
+`FuturesDay.tsx` replaces everything between the header and the footer on
+/futures. It's one block, so each word exists once and the Desktop, Tablet and
+Phone versions can't drift apart again. Previews: `futures-preview-desktop.jpg`
+and `futures-preview-phone.jpg`. The photos in the previews are stand-ins; you
+pick the real ones in Framer.
+
+1. **Duplicate the /futures page first** (right-click > Duplicate), so you can go back.
+2. Add the component: Assets > Code > + > New component, name it `FuturesDay`,
+   paste the whole file, save.
+3. On /futures, select **Desktop**. Delete every section between the header and
+   the footer. Do the same on **Tablet** and **Phone**: check the Layers panel on
+   each, because the old tablet text is where "26 June 2025" lives.
+4. Drag `FuturesDay` in on Desktop, between the header and footer. Width: Fill.
+   Height: Fit content. Check it appears on Tablet and Phone too.
+5. In the right-hand panel set:
+   - Hero image: the schoolchildren at the fence (IMG 3399 2).
+   - Veterans image: CY with Vets. Only if the veterans are happy to appear.
+   - Partners: the three existing card photos.
+6. Page SEO settings: title "Futures & Arrivals Day, Fri 25 June 2027 | Headcorn",
+   description "Watch the display aircraft fly in the day before the airshow.
+   £10, free for veterans and schoolchildren. Headcorn Aerodrome, Kent, Friday
+   25 June 2027."
+7. Preview at all three sizes, then publish.
+
+What it includes: hero with countdown and the £10 booking button; a key-facts
+strip; what's on; three ticket cards (Friday £10, Veterans free, Schools free);
+last year's numbers; a veterans photo band; partners; five FAQs; a red band
+selling the weekend. It also writes Event and FAQ structured data for Google,
+so you don't need custom code on this page.
+
+Check before publishing: the stats (5+ schools, 15+ stands, 350+ students and
+veterans) are labelled "last year". Change the label in the panel if they're
+from another year. Veterans and Schools cards link to /contact: change the
+links if you have a booking form for groups.
