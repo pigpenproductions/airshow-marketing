@@ -131,3 +131,4 @@ shared for promotion. Credit every photo.
 ## Other projects
 
 - `belmont-house/`: Belmont House Airshow, new project, £70k budget. Start at `belmont-house/README.md`.
+- `website/audit-2026-12/`: full check of headcornairshow.com (3 Dec 2026), with a prioritised fix list and screenshots.
