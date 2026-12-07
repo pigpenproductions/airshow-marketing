@@ -44,7 +44,7 @@ module.exports = {
     art_hero: '',
     art_theme: '',
     art_xmas: 'https://mcusercontent.com/9594729bee0ee991ebd485166/images/67fc4d7a-d076-0f3a-e41c-62e78cce1a09.jpg',
-    art_lights: '',
+    art_lights: 'https://mcusercontent.com/9594729bee0ee991ebd485166/images/8a9339cf-f8a4-f617-6b84-264d532d0738.jpg',
     art_xmas_wrap: 'https://mcusercontent.com/9594729bee0ee991ebd485166/images/c4bf4f10-9355-7067-7d05-ce5ec19d06bb.jpg',
     gal_hurricane: 'https://mcusercontent.com/9594729bee0ee991ebd485166/images/d9830436-de56-ff8c-b55d-50e4a4197c64.jpg',
     gal_catalina: 'https://mcusercontent.com/9594729bee0ee991ebd485166/images/8bd8bbdc-2a4b-d5a5-6bbc-16b35a44df77.jpg',
