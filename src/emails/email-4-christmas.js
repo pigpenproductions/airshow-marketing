@@ -1,9 +1,9 @@
 // Email 4: Christmas gift push. Send early to mid December 2026, last chance by 20 Dec.
 // Bold template. Gifting is the one way to pull GA buyers forward, so the whole
-// email sells a ticket as a present. Urgency comes from Christmas and the Tier 1
-// deadline (31 Jan), not from price talk.
+// email sells a ticket as a present. Urgency comes from Christmas only:
+// no price deadlines or price rises in this email.
 // [CONFIRM] before sending: e-ticket confirmations can be forwarded or printed as a present.
-// [CONFIRM] Tier 1 deadline 23:59 Sun 31 January, and the other ticket prices (as Email 1).
+// [CONFIRM] Ticket prices (as Email 1).
 // Photography: James Hill, HIA 2026.
 
 const path = require('path');
@@ -15,7 +15,7 @@ module.exports = {
   subject: 'Put June under the tree.',
   // A/B subject: 'The present they open in June.'
   campaign: 'hia27_christmas',
-  preheader: 'A Headcorn 2027 e-ticket, from £30. No posting deadline.',
+  preheader: 'Gift something to look forward to. Headcorn 2027 e-tickets, from £30.',
   credits: 'Photography: James Hill, Headcorn International Airshow 2026.',
 
   art: [
@@ -101,21 +101,20 @@ module.exports = {
     {
       type: 'copy',
       key: 'intro',
-      eyebrow: 'Christmas, sorted',
-      title: 'Open it in December. Use it in June.',
+      eyebrow: 'The gift of June',
+      title: 'Gift something to look forward to.',
       paragraphs: [
-        'Headcorn International Airshow, Saturday 26 and Sunday 27 June 2027. Every ticket is an <span style="white-space:nowrap;">e-ticket</span>, so there is no posting deadline.',
-        'Buy it tonight. Print it or forward it. Give it on Christmas Day.',
+        "A summer experience like no other. The world's most intimate airshow, on the grass at Headcorn Aerodrome, Saturday 26 and Sunday 27 June 2027.",
+        'Spitfires, Hurricanes and Mustangs close enough to feel. Every ticket is an <span style="white-space:nowrap;">e-ticket</span>: print it, pop it in a card, and leave it under the tree.',
       ],
       cta: { label: 'Get tickets', link: 'tickets', utmContent: 'intro_cta' },
-      note: 'Still at 2026 prices until 23:59 on Sunday 31 January.',
     },
     {
       type: 'prices',
-      eyebrow: 'Adult day ticket',
-      now: { label: 'Now to 31 Jan', price: '£30' },
+      eyebrow: 'Stocking fillers',
+      now: { label: 'Adult day', price: '£30' },
       steps: null,
-      fallback: "Last year's price, for now. It steps up on 1 February.",
+      fallback: 'One ticket. Six months of looking forward to it.',
       listTitle: 'One for everyone on the list',
       rows: [
         { label: 'Adult weekend', price: '£48' },
@@ -127,20 +126,20 @@ module.exports = {
     { type: 'art', key: 'art_xmas_wrap', link: 'tickets', utmContent: 'wrap' },
     {
       type: 'typewall',
-      eyebrow: 'What they saw last June',
+      eyebrow: 'Our first show. Last June.',
       lines: [{ text: '4 Hurricanes.' }, { text: 'One field in Kent.', red: true }],
-      after: '30+ aircraft from 18 operators across four countries, 20+ WWII veterans and an RAF Chinook. The 2027 lineup lands in the new year.',
+      after: 'That was year one. Our inaugural show brought 30+ aircraft from 18 operators across four countries, 20+ WWII veterans and an RAF Chinook. Now we have support from all over the world, and 2027 goes bigger.',
     },
     {
       type: 'band',
-      eyebrow: 'Christmas',
-      title: 'Buy now. Give it on Christmas Day.',
-      paragraphs: ['From £30 for an adult day, at 2026 prices until 31 January.'],
+      eyebrow: 'Christmas at Headcorn',
+      title: 'Jingle bells. Merlin engines.',
+      paragraphs: ["Dashing through the sky this June. Give someone a day on the crowd line, and a summer they'll talk about all year."],
       label: 'Get tickets',
       link: 'tickets',
       utmContent: 'band',
     },
-    { type: 'signoff', lines: ['Happy Christmas from all of us at Headcorn.', 'See you in June.'] },
+    { type: 'signoff', lines: ['Merry Christmas from all of us at Headcorn.', 'See you in June.'] },
     {
       type: 'gallery',
       key: 'gallery',
