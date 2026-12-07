@@ -99,6 +99,9 @@ duplicate `mc:edit` names. It warns about every placeholder still in the email.
 - [ ] Subject "Put June under the tree." / preheader "A Headcorn 2027 e-ticket, from £30. No posting deadline." A/B option: "The present they open in June."
 - [ ] Mustang "QI" close-up fronts the "No wrapping. No posting." artboard. Covered by the display-owner check above.
 - [ ] Same Tier 1 deadline and ticket prices as Email 1.
+- [ ] "Photos by James Hill" gallery at the bottom: Hurricane GZ-L, Catalina with jeeps (re-enactors in shot),
+      Mustang "50 B" in flight, aerobatic smoke pass, Spitfire FX-M taxiing, Piper Cub "JD". The gallery block
+      (`type: 'gallery'`) is in `src/template-bold.js` and any email can use it.
 
 **Links**
 - [x] Tickets, website, Instagram, Facebook, TikTok.

@@ -45,6 +45,36 @@
       "file": "art_xmas_wrap.jpg",
       "w": 600,
       "h": 600
+    },
+    "gal_hurricane": {
+      "file": "gal_hurricane.jpg",
+      "w": 282,
+      "h": 188
+    },
+    "gal_catalina": {
+      "file": "gal_catalina.jpg",
+      "w": 282,
+      "h": 188
+    },
+    "gal_mustang": {
+      "file": "gal_mustang.jpg",
+      "w": 282,
+      "h": 188
+    },
+    "gal_aero": {
+      "file": "gal_aero.jpg",
+      "w": 282,
+      "h": 188
+    },
+    "gal_spitfire": {
+      "file": "gal_spitfire.jpg",
+      "w": 282,
+      "h": 188
+    },
+    "gal_cub": {
+      "file": "gal_cub.jpg",
+      "w": 282,
+      "h": 188
     }
   },
   "warnings": []

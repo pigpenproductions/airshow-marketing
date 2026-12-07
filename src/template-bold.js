@@ -128,7 +128,35 @@ function prices(b) {
   return row(`<div mc:edit="prices">${eyebrow(b.eyebrow)}${ladder}${list}</div>`, `44px ${P}px 48px ${P}px`);
 }
 
-const BLOCKS = { art, copy, prices, typewall, band, signoff };
+// Photo gallery: two-up grid of artboards with a heading and a credit line.
+function gallery(b, ctx) {
+  const G = 12;
+  const cellW = (W - P * 2 - G) / 2;
+  const cell = (key) => {
+    const a = ctx.art[key];
+    const img = `<img src="${a.src}" width="${cellW}" height="${Math.round((cellW * a.h) / a.w)}" alt="${a.alt}" style="display:block;width:100%;max-width:${cellW}px;height:auto;border:0;outline:none;text-decoration:none;font-family:${FB};font-size:12px;line-height:16px;color:${C.muted};-ms-interpolation-mode:bicubic;" />`;
+    return b.link ? `<a href="${utm(ctx.links[b.link], ctx.campaign, `${b.utmContent}_${key}`)}" target="_blank" style="display:block;text-decoration:none;">${img}</a>` : img;
+  };
+  const rows = [];
+  for (let i = 0; i < b.keys.length; i += 2) {
+    rows.push(`<tr>
+<td width="${cellW}" valign="top" style="width:${cellW}px;padding:0 0 ${G}px 0;">${cell(b.keys[i])}</td>
+<td width="${G}" style="width:${G}px;font-size:0;line-height:0;">&nbsp;</td>
+<td width="${cellW}" valign="top" style="width:${cellW}px;padding:0 0 ${G}px 0;">${b.keys[i + 1] ? cell(b.keys[i + 1]) : '&nbsp;'}</td>
+</tr>`);
+  }
+  const title = b.title
+    ? `<p class="h2" style="margin:0 0 ${b.intro ? 12 : 22}px 0;font-family:${FD};font-weight:900;font-size:46px;line-height:44px;text-transform:uppercase;color:${C.text};mso-line-height-rule:exactly;">${b.title}</p>`
+    : '';
+  const intro = b.intro ? `<p style="margin:0 0 22px 0;font-family:${FB};font-size:15px;line-height:23px;color:${C.muted};">${b.intro}</p>` : '';
+  const credit = b.credit ? `<p style="margin:${12 - G}px 0 0 0;font-family:${FB};font-size:12px;line-height:17px;color:${C.muted};">${b.credit}</p>` : '';
+  return row(
+    `<div mc:edit="${b.key || 'gallery'}">${b.eyebrow ? eyebrow(b.eyebrow) : ''}${title}${intro}<table ${T} width="100%" style="width:100%;">${rows.join('')}</table>${credit}</div>`,
+    `${b.top ?? 48}px ${P}px ${b.bottom ?? 8}px ${P}px`
+  );
+}
+
+const BLOCKS = { art, copy, prices, typewall, band, signoff, gallery };
 
 // ---------- frame ----------
 
