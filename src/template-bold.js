@@ -46,7 +46,7 @@ function art(b, ctx) {
   const credit = a.credit
     ? `<p style="margin:0;padding:8px ${P}px 0 ${P}px;font-family:${FB};font-size:10px;line-height:14px;letter-spacing:0.06em;color:${C.muted};">${a.credit}</p>`
     : '';
-  return `<tr><td style="padding:${b.gap == null ? 0 : b.gap}px 0 0 0;"><div mc:edit="${b.key}"><table ${T} width="100%" style="width:100%;"><tr><td bgcolor="${C.panel}" style="background-color:${C.panel};">${linked}</td></tr></table>${credit}</div></td></tr>`;
+  return `<tr><td style="padding:${b.gap == null ? 0 : b.gap}px 0 0 0;"><div mc:edit="${b.edit || b.key}"><table ${T} width="100%" style="width:100%;"><tr><td bgcolor="${C.panel}" style="background-color:${C.panel};">${linked}</td></tr></table>${credit}</div></td></tr>`;
 }
 
 function copy(b, ctx) {

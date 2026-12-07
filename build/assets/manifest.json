@@ -36,6 +36,11 @@
       "w": 600,
       "h": 640
     },
+    "art_lights": {
+      "file": "art_lights.jpg",
+      "w": 600,
+      "h": 64
+    },
     "art_xmas": {
       "file": "art_xmas.jpg",
       "w": 600,
