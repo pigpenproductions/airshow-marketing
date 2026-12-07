@@ -44,6 +44,7 @@ module.exports = {
     art_hero: '',
     art_theme: '',
     art_xmas: '',
+    art_xmas_wrap: '',
     art_flying: '',
     art_t1_hero: '',
     art_t1_taxi: '',

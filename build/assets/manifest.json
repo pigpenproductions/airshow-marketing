@@ -40,6 +40,11 @@
       "file": "art_xmas.jpg",
       "w": 600,
       "h": 660
+    },
+    "art_xmas_wrap": {
+      "file": "art_xmas_wrap.jpg",
+      "w": 600,
+      "h": 600
     }
   },
   "warnings": []

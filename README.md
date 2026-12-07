@@ -8,7 +8,7 @@ ghost tables and `mc:edit` regions come out exactly as written.
 |---|---|---|
 | 1 | Tier 1 deadline, GA tickets (bold template) | `build/email-1-tier1.html` / `.txt` |
 | 3 | 2027 reintroduction, sent October (bold template) | `build/email-3-reintro.html` / `.txt` |
-| 4 | Christmas push, DRAFT for December (bold template) | `build/email-4-christmas.html` / `.txt` |
+| 4 | Christmas gift push, send early-mid December, by 20 Dec (bold template) | `build/email-4-christmas.html` / `.txt` |
 
 Email 2 (premium early-bird) is not built yet.
 
@@ -94,6 +94,11 @@ duplicate `mc:edit` names. It warns about every placeholder still in the email.
 - [x] "2026 was the warm-up", "Bigger show. Bigger ambitions." and "2027 goes bigger." Confirmed.
 - [ ] 2026 figures: 4 Hurricanes, 30+ aircraft, 18 operators, four countries,
       20+ WWII veterans, RAF Chinook.
+
+**Email 4 (Christmas)**
+- [ ] Subject "Put June under the tree." / preheader "A Headcorn 2027 e-ticket, from £30. No posting deadline." A/B option: "The present they open in June."
+- [ ] Mustang "QI" close-up fronts the "No wrapping. No posting." artboard. Covered by the display-owner check above.
+- [ ] Same Tier 1 deadline and ticket prices as Email 1.
 
 **Links**
 - [x] Tickets, website, Instagram, Facebook, TikTok.
