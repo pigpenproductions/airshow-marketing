@@ -104,7 +104,7 @@ module.exports = {
       eyebrow: 'The gift of June',
       title: 'Gift something to look forward to.',
       paragraphs: [
-        "A summer experience like no other. The world's most intimate airshow, on the grass at Headcorn Aerodrome, Saturday 26 and Sunday 27 June 2027.",
+        "A summer experience like no other. The UK's most intimate airshow, on the grass at Headcorn Aerodrome, Saturday 26 and Sunday 27 June 2027.",
         'Spitfires, Hurricanes and Mustangs close enough to feel. Every ticket is an <span style="white-space:nowrap;">e-ticket</span>: print it, pop it in a card, and leave it under the tree.',
       ],
       cta: { label: 'Get tickets', link: 'tickets', utmContent: 'intro_cta' },
