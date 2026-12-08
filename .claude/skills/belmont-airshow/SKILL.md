@@ -7,7 +7,8 @@ description: Use for any Belmont Airshow 2027 task - budget, plans, announcement
 
 New show, set up 30 November 2026. Budget £70,000 total. Files live in
 `belmont-house/`: read `README.md` (facts), `BUDGET.md` and `budget.csv`
-(money), `PLAYBOOK.md` (how we sell), `TIMELINE.md` (when).
+(money), `PLAYBOOK.md` (how we sell), `TIMELINE.md` (when),
+`HISTORY-AND-BOARD.md` (house history, trustees, ground-show angles).
 
 ## The job
 Run a first-year airshow at Belmont that breaks even on £70k and builds an
