@@ -1,6 +1,6 @@
 # HIA27 Christmas gift post
 
-Matches Email 4 ("Put June under the tree."). Photography: James Hill, HIA 2026.
+Companion to Email 4 ("Put June under the tree."). Photography: James Hill, HIA 2026.
 Rebuild the images with `node scripts/social-xmas.js`.
 
 | File | Use |
@@ -15,7 +15,7 @@ Rebuild the images with `node scripts/social-xmas.js`.
 
 ## Instagram caption
 
-Put June under the tree. 🎄✈️
+Put an airshow under the tree. 🎄✈️
 
 Still stuck on what to get them? Gift something to look forward to: a day at the UK's most intimate airshow.
 
@@ -29,7 +29,7 @@ Spitfires, Hurricanes and Mustangs, close enough to feel. 26-27 June 2027, Headc
 
 ## Facebook caption
 
-Put June under the tree. 🎄
+Put an airshow under the tree. 🎄
 
 Still stuck for a present? Give them something to look forward to: a day at the UK's most intimate airshow, with Spitfires, Hurricanes and Mustangs close enough to feel.
 
@@ -49,7 +49,7 @@ Every ticket is an e-ticket, so there's nothing to post. Print it, pop it in a c
 
 ## Alt text
 
-1. Put June under the tree. A Spitfire in flight under a string of Christmas lights.
+1. Put an airshow under the tree. A Spitfire in flight under a string of Christmas lights.
 2. No wrapping. No posting. A P-51 Mustang up close. Every ticket is an e-ticket.
 3. Our first show, last June: 4 Hurricanes, one field in Kent. A Hurricane pilot in the cockpit.
 4. Gift something to look forward to. The UK's most intimate airshow, 26-27 June 2027. E-tickets from £30. A Spitfire taxiing.

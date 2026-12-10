@@ -52,7 +52,7 @@ const specs = [
     sky: 'linear-gradient(170deg,#6FA8DC 0%,#80B3E3 45%,#8AAED6 100%)',
     planeStyle: 'width:580px;left:-26px;top:168px;transform:rotate(-4deg)',
     layers: `<div style="position:absolute;left:0;right:0;top:0;height:74px;background:#07090F"></div>
-      <div style="position:absolute;left:0;right:0;top:92px;text-align:center"><div class="d fit" data-w="500">Put June</div></div>
+      <div style="position:absolute;left:0;right:0;top:92px;text-align:center"><div class="d fit" data-w="500">Put an airshow</div></div>
       <div style="position:absolute;left:0;right:0;bottom:52px;text-align:center"><div class="d fit" data-w="500" style="color:${RED}">under the tree.</div></div>
       ${foot('Headcorn International Airshow', 'Swipe &rarr;', '#0A1543')}`,
     front: lights(W, { top: 4 }),
@@ -104,7 +104,7 @@ const specs = [
     sky: 'linear-gradient(170deg,#6FA8DC 0%,#80B3E3 45%,#8AAED6 100%)',
     planeStyle: 'width:600px;left:-34px;top:262px;transform:rotate(-4deg)',
     layers: `<div style="position:absolute;left:0;right:0;top:0;height:120px;background:#07090F"></div>
-      <div style="position:absolute;left:0;right:0;top:150px;text-align:center"><div class="d fit" data-w="490">Put June</div></div>
+      <div style="position:absolute;left:0;right:0;top:150px;text-align:center"><div class="d fit" data-w="490">Put an airshow</div></div>
       <div style="position:absolute;left:0;right:0;top:690px;text-align:center"><div class="d fit" data-w="490" style="color:${RED}">under the tree.</div></div>
       <div style="position:absolute;left:30px;right:30px;bottom:56px;text-align:center;font-family:Geist;font-size:21px;line-height:29px;color:#0A1543;font-weight:600">Headcorn 2027 e-tickets, from £30.<br>Print it. Pop it in a card.</div>`,
     front: lights(W, { top: 48 }),
