@@ -1,6 +1,7 @@
 # HIA27 Christmas gift post
 
-Companion to Email 4 ("Put June under the tree."). Photography: James Hill, HIA 2026.
+Companion to Email 4 ("Put June under the tree."). Slides 2-4: James Hill, HIA 2026.
+Slide 1 and the Story: the Catalina at dusk, HIA 2026 (`HIA 26 Photos and Videos/P1029416.jpg`, Lumix S5). **Confirm who took it and credit them before posting.**
 Rebuild the images with `node scripts/social-xmas.js`.
 
 | File | Use |
@@ -49,7 +50,7 @@ Every ticket is an e-ticket, so there's nothing to post. Print it, pop it in a c
 
 ## Alt text
 
-1. Put an airshow under the tree. A Spitfire in flight under a string of Christmas lights.
+1. Put an airshow under the tree. A Catalina flying boat on the grass at Headcorn at dusk, under a string of Christmas lights.
 2. No wrapping. No posting. A P-51 Mustang up close. Every ticket is an e-ticket.
 3. Our first show, last June: 4 Hurricanes, one field in Kent. A Hurricane pilot in the cockpit.
 4. Gift something to look forward to. The UK's most intimate airshow, 26-27 June 2027. E-tickets from £30. A Spitfire taxiing.

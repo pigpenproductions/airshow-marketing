@@ -1,5 +1,5 @@
 // Christmas gift social set for HIA27: a 4-slide 4:5 carousel and a 9:16 Story.
-// Same look as Email 4 (Put June under the tree). Output: social/christmas/*.jpg
+// Companion to Email 4. Slide 1 and the Story use the Catalina at dusk (photographer to confirm). Output: social/christmas/*.jpg
 // at 1080 wide. Photography: James Hill, HIA 2026.
 //   node scripts/social-xmas.js
 
@@ -45,16 +45,16 @@ const foot = (left, right, color = '#fff') => `<div style="position:absolute;lef
 const W = 540;
 const specs = [
   {
+    // The Catalina at dusk, Headcorn 2026: the most unusual shot we have.
     file: 'xmas-carousel-1.jpg',
-    photo: photo('spitfire-flypast.jpg'),
+    photo: photo('catalina-dusk.jpg'),
     width: W, height: 675,
-    cutout: { mode: 'blue' },
-    sky: 'linear-gradient(170deg,#6FA8DC 0%,#80B3E3 45%,#8AAED6 100%)',
-    planeStyle: 'width:580px;left:-26px;top:168px;transform:rotate(-4deg)',
-    layers: `<div style="position:absolute;left:0;right:0;top:0;height:74px;background:#07090F"></div>
-      <div style="position:absolute;left:0;right:0;top:92px;text-align:center"><div class="d fit" data-w="500">Put an airshow</div></div>
-      <div style="position:absolute;left:0;right:0;bottom:52px;text-align:center"><div class="d fit" data-w="500" style="color:${RED}">under the tree.</div></div>
-      ${foot('Headcorn International Airshow', 'Swipe &rarr;', '#0A1543')}`,
+    sky: 'linear-gradient(180deg,#07090F 0%,#07090F 11%,#123A63 16%,#3F7FAE 26%,#4E93C0 30%,#4E93C0 34%,#151912 72%,#0F120D 100%)',
+    photoStyle: 'left:-70px;top:150px;width:680px;-webkit-mask-image:linear-gradient(180deg,transparent 0%,#000 14%,#000 86%,transparent 100%)',
+    shade: 'linear-gradient(180deg,rgba(5,7,15,0) 0%,rgba(5,7,15,.25) 14%,rgba(5,7,15,0) 34%,rgba(5,7,15,0) 70%,rgba(5,7,15,.55) 100%)',
+    layers: `<div style="position:absolute;left:0;right:0;top:90px;text-align:center"><div class="d fit" data-w="500">Put an airshow</div></div>
+      <div style="position:absolute;left:0;right:0;bottom:50px;text-align:center"><div class="d fit" data-w="500" style="color:#E3141B">under the tree.</div></div>
+      ${foot('Headcorn International Airshow', 'Swipe &rarr;')}`,
     front: lights(W, { top: 4 }),
   },
   {
@@ -96,17 +96,15 @@ const specs = [
     front: lights(W, { top: 8 }),
   },
   {
-    // Story: keep the middle-lower band clear for the link sticker.
+    // Story: the Catalina at dusk. Keep the lower-middle clear for the link sticker.
     file: 'xmas-story.jpg',
-    photo: photo('spitfire-flypast.jpg'),
+    photo: photo('catalina-dusk.jpg'),
     width: W, height: 960,
-    cutout: { mode: 'blue' },
-    sky: 'linear-gradient(170deg,#6FA8DC 0%,#80B3E3 45%,#8AAED6 100%)',
-    planeStyle: 'width:600px;left:-34px;top:262px;transform:rotate(-4deg)',
-    layers: `<div style="position:absolute;left:0;right:0;top:0;height:120px;background:#07090F"></div>
-      <div style="position:absolute;left:0;right:0;top:150px;text-align:center"><div class="d fit" data-w="490">Put an airshow</div></div>
-      <div style="position:absolute;left:0;right:0;top:690px;text-align:center"><div class="d fit" data-w="490" style="color:${RED}">under the tree.</div></div>
-      <div style="position:absolute;left:30px;right:30px;bottom:56px;text-align:center;font-family:Geist;font-size:21px;line-height:29px;color:#0A1543;font-weight:600">Headcorn 2027 e-tickets, from £30.<br>Print it. Pop it in a card.</div>`,
+    sky: 'linear-gradient(180deg,#07090F 0%,#07090F 12%,#123A63 17%,#3F7FAE 26%,#4E93C0 31%,#4E93C0 36%,#151912 62%,#0F120D 100%)',
+    photoStyle: 'left:-120px;top:262px;width:740px;-webkit-mask-image:linear-gradient(180deg,transparent 0%,#000 14%,#000 86%,transparent 100%)',
+    layers: `<div style="position:absolute;left:0;right:0;top:150px;text-align:center"><div class="d fit" data-w="490">Put an airshow</div></div>
+      <div style="position:absolute;left:0;right:0;top:700px;text-align:center"><div class="d fit" data-w="490" style="color:#E3141B">under the tree.</div></div>
+      <div style="position:absolute;left:30px;right:30px;bottom:56px;text-align:center;font-family:Geist;font-size:21px;line-height:29px;color:#F4F5F8;font-weight:600">Headcorn 2027 e-tickets, from £30.<br>Print it. Pop it in a card.</div>`,
     front: lights(W, { top: 48 }),
   },
 ];
