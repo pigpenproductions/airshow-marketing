@@ -23,6 +23,34 @@ Rebuild the images with `node scripts/social-xmas.js`.
 - Instagram bio and Story sticker: `https://headcornairshow.com/tickets?utm_source=instagram&utm_medium=social&utm_campaign=hia27_christmas&utm_content=carousel`
 - Facebook post: `https://headcornairshow.com/tickets?utm_source=facebook&utm_medium=social&utm_campaign=hia27_christmas&utm_content=carousel`
 
+## Single poster caption (xmas-dusk-alex.jpg)
+
+### Instagram
+
+Put an airshow under the tree. 🎄✈️
+
+A Catalina flying boat at dusk on the grass at Headcorn. Next June there'll be Spitfires, Hurricanes and Mustangs too, close enough to feel.
+
+Give someone a summer day at the UK's most intimate airshow, and six months of looking forward to it.
+
+🎁 E-tickets, so print it and pop it in a card
+🎟️ From £30, family tickets available
+📅 26-27 June 2027, Headcorn Aerodrome, Kent
+👉 Link in bio
+
+#HeadcornAirshow #HIA27 #ChristmasGifts #GiftIdeas #Catalina #Spitfire #Airshow #Kent #AviationGifts
+
+### Facebook
+
+Put an airshow under the tree. 🎄
+
+Last June our very first show brought 30+ aircraft from four countries to one field in Kent, and now we have support from all over the world. 2027 goes bigger.
+
+Give someone a summer day at the UK's most intimate airshow. Every ticket is an e-ticket, so print it, pop it in a card and leave it under the tree.
+
+🎟️ From £30: https://headcornairshow.com/tickets?utm_source=facebook&utm_medium=social&utm_campaign=hia27_christmas&utm_content=poster
+📅 26-27 June 2027, Headcorn Aerodrome, Kent
+
 ## Instagram caption
 
 Put an airshow under the tree. 🎄✈️
