@@ -7,6 +7,8 @@ Rebuild the images with `node scripts/social-xmas.js`.
 | File | Use |
 |---|---|
 | `xmas-carousel-1.jpg` to `-4.jpg` | Instagram and Facebook carousel, 1080 x 1350, in that order |
+| `xmas-poster.jpg` | Poster version: the Catalina cut out on a twilight gradient, logo top, gift line bottom. 1080 x 1350. Use as slide 1, or post on its own and run it as the ad |
+| `xmas-poster-story.jpg` | Poster version for Stories, 1080 x 1920 |
 | `xmas-story.jpg` | Instagram and Facebook Story, 1080 x 1920. Put the link sticker in the clear sky above the bottom line |
 
 ## Links

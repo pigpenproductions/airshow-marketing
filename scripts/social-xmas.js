@@ -109,6 +109,29 @@ const specs = [
   },
 ];
 
+// Poster style: the Catalina cut out on a twilight gradient, logo at the top,
+// the gift line at the bottom. Cutout: assets/photos/catalina-dusk-cutout.png.
+const CUT = 'file://' + photo('catalina-dusk-cutout.png');
+const LOGO_W = 'file://' + path.join(ROOT, 'assets', 'hia-logo-white.png');
+const TWILIGHT =
+  'linear-gradient(180deg,#060B1C 0%,#0B1838 16%,#1C3566 29%,#56669A 37%,#C99099 43%,#EFAA8B 48%,#D4928F 52%,#8A6A8E 58%,#3A3866 66%,#151632 76%,#08091A 100%)';
+const posterSpec = (file, H, { planeTop, planeW, textTop }) => ({
+  file,
+  photo: null,
+  width: W, height: H,
+  sky: TWILIGHT,
+  layers: `<img src="${LOGO_W}" style="position:absolute;left:50%;top:${Math.round(H * 0.06)}px;width:96px;margin-left:-48px;opacity:.96">
+    <img src="${CUT}" style="position:absolute;left:50%;top:${planeTop}px;width:${planeW}px;margin-left:-${planeW / 2}px;filter:brightness(1.22) contrast(1.05) drop-shadow(0 18px 24px rgba(8,6,20,.45))">
+    <div style="position:absolute;left:0;right:0;top:${textTop}px;text-align:center">
+      <div class="d fit" data-w="420">Put an airshow</div><br>
+      <div class="d fit" data-w="420" style="color:#FF4B4B;margin-top:4px">under the tree.</div>
+      <div class="s" style="margin-top:22px;font-size:11px;color:#E8DCEB">26-27 June 2027 &middot; Headcorn Aerodrome, Kent</div>
+      <div class="s" style="margin-top:8px;font-size:11px;color:#E8DCEB">E-tickets from £30 &middot; headcornairshow.com</div>
+    </div>`,
+});
+specs.push(posterSpec('xmas-poster.jpg', 675, { planeTop: 236, planeW: 500, textTop: 452 }));
+specs.push(posterSpec('xmas-poster-story.jpg', 960, { planeTop: 362, planeW: 480, textTop: 640 }));
+
 (async () => {
   fs.mkdirSync(OUT, { recursive: true });
   const browser = await launch();
