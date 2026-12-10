@@ -7,7 +7,9 @@ Rebuild the images with `node scripts/social-xmas.js`.
 | File | Use |
 |---|---|
 | `xmas-carousel-1.jpg` to `-4.jpg` | Instagram and Facebook carousel, 1080 x 1350, in that order |
-| `xmas-topdown-red.jpg` | **Recommended hook.** Top-down Catalina on Christmas red, logo top, gift line bottom. 1080 x 1350. Source: the drone shot of the flight line (`HIA 26 Photos and Videos/images 9.png`, only 1080px, so the plane is slightly soft). Ask whoever flew the drone for the full-size original |
+| `xmas-dusk.jpg` | **Lead image.** Alex's layout: the Catalina at dusk, white logo top, "Put an airshow under the tree." and dates/price on the grass. 1080 x 1350. Sky extended upwards from the photo's own clouds. Photo: P1029416 (Lumix S5), photographer to confirm |
+| `xmas-dusk-story.jpg` | Same, for Stories, 1080 x 1920 |
+| `xmas-topdown-red.jpg` | Alternative. Top-down Catalina on Christmas red, logo top, gift line bottom. 1080 x 1350. Source: the drone shot of the flight line (`HIA 26 Photos and Videos/images 9.png`, only 1080px, so the plane is slightly soft). Ask whoever flew the drone for the full-size original |
 | `xmas-topdown-navy.jpg` | Same, on twilight navy |
 | `xmas-topdown-red-story.jpg` | Red version for Stories, 1080 x 1920 |
 | `xmas-poster.jpg` | Poster version: the Catalina cut out on a twilight gradient, logo top, gift line bottom. 1080 x 1350. Use as slide 1, or post on its own and run it as the ad |
