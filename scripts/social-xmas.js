@@ -157,17 +157,20 @@ specs.push(flatPoster('xmas-topdown-red-story.jpg', 960, XRED, { planeTop: 370, 
 // Alex's layout: the full Catalina-at-dusk photo, white logo top, gift line on the grass.
 // The photo is wider than 4:5, so the sky is extended upwards (mirrored clouds, darkened)
 // to keep the whole aircraft in frame: assets/photos/catalina-dusk-feed.jpg and -story.jpg.
+const LOGO_C = 'file://' + path.join(ROOT, 'assets', 'hia-logo.png');
 const duskPoster = (file, H, src) => ({
   file,
   photo: photo(src),
   width: W, height: H,
-  shade: 'linear-gradient(180deg,rgba(5,8,18,.25) 0%,rgba(5,8,18,0) 20%,rgba(5,8,18,0) 60%,rgba(5,8,10,.5) 80%,rgba(5,8,10,.75) 100%)',
-  layers: `<img src="${LOGO_W}" style="position:absolute;left:50%;top:${Math.round(H * 0.045)}px;width:${H > 700 ? 104 : 92}px;margin-left:-${H > 700 ? 52 : 46}px">
-    <div style="position:absolute;left:0;right:0;bottom:${Math.round(H * 0.07)}px;text-align:center;color:#fff">
-      <div class="d" style="font-size:52px;line-height:.92">Put an airshow</div>
-      <div class="d" style="font-size:52px;line-height:.92;margin-top:4px">under the tree.</div>
-      <div class="s" style="margin-top:16px;font-size:11px;letter-spacing:.2em;display:flex;justify-content:center;gap:22px"><span>26-27 June 2027</span><span>Headcorn, Kent</span><span>E-tickets from £30</span></div>
-    </div>`,
+  shade: 'linear-gradient(180deg,rgba(5,8,18,.15) 0%,rgba(5,8,18,0) 18%,rgba(5,8,18,0) 58%,rgba(5,8,10,.5) 78%,rgba(5,8,10,.8) 100%)',
+  layers: `${lights(W, { top: 0 })}
+    <img src="${LOGO_W}" style="position:absolute;left:50%;top:${Math.round(H * 0.075)}px;width:${H > 700 ? 116 : 104}px;margin-left:-${H > 700 ? 58 : 52}px;filter:drop-shadow(0 2px 10px rgba(0,0,0,.35))">
+    <div style="position:absolute;left:0;right:0;bottom:${Math.round(H * 0.11)}px;text-align:center;color:#fff">
+      <div class="d" style="font-size:56px;line-height:1.02;letter-spacing:.03em">Put an airshow</div>
+      <div class="d" style="font-size:56px;line-height:1.02;letter-spacing:.03em;margin-top:6px">under the tree</div>
+      <div class="s" style="margin-top:18px;font-size:13px;letter-spacing:.08em;font-weight:700;display:flex;justify-content:center;gap:24px"><span>26-27 June 2027</span><span>Headcorn, Kent</span><span>E-tickets from £30</span></div>
+    </div>
+    <div style="position:absolute;left:0;bottom:4px;transform:scaleY(-1)">${lights(W, { top: 0 }).replace('position:absolute;left:0;top:0px;', 'position:relative;')}</div>`,
 });
 specs.push(duskPoster('xmas-dusk.jpg', 675, 'catalina-dusk-feed.jpg'));
 specs.push(duskPoster('xmas-dusk-story.jpg', 960, 'catalina-dusk-story.jpg'));
