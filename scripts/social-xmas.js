@@ -132,6 +132,28 @@ const posterSpec = (file, H, { planeTop, planeW, textTop }) => ({
 specs.push(posterSpec('xmas-poster.jpg', 675, { planeTop: 236, planeW: 500, textTop: 452 }));
 specs.push(posterSpec('xmas-poster-story.jpg', 960, { planeTop: 362, planeW: 480, textTop: 640 }));
 
+// Poster, top-down: the Catalina from the drone shot of the flight line (HIA 2026),
+// cut out on a flat colour. Two colourways.
+const TOP = 'file://' + photo('catalina-topdown-cutout.png');
+const flatPoster = (file, H, bg, { planeTop, planeW, glow }) => ({
+  file,
+  photo: null,
+  width: W, height: H,
+  sky: bg,
+  layers: `<img src="${LOGO_W}" style="position:absolute;left:50%;top:${Math.round(H * 0.07)}px;width:92px;margin-left:-46px">
+    <img src="${TOP}" style="position:absolute;left:50%;top:${planeTop}px;width:${planeW}px;margin-left:-${planeW / 2}px;filter:drop-shadow(0 22px 26px ${glow})">
+    <div style="position:absolute;left:0;right:0;bottom:${Math.round(H * 0.075)}px;text-align:center;color:#fff">
+      <div class="d" style="font-size:44px;line-height:.9">Put an airshow</div>
+      <div class="d" style="font-size:44px;line-height:.9;margin-top:4px">under the tree.</div>
+      <div class="s" style="margin-top:16px;font-size:10.5px;letter-spacing:.22em;opacity:.9">26-27 June 2027 &middot; Headcorn, Kent &middot; E-tickets from £30</div>
+    </div>`,
+});
+const XRED = 'radial-gradient(120% 80% at 50% 45%,#B0101F 0%,#9A0B1B 55%,#7E0815 100%)';
+const XNAVY = 'radial-gradient(120% 80% at 50% 45%,#1D3566 0%,#10204A 55%,#080F2A 100%)';
+specs.push(flatPoster('xmas-topdown-red.jpg', 675, XRED, { planeTop: 230, planeW: 480, glow: 'rgba(40,0,6,.45)' }));
+specs.push(flatPoster('xmas-topdown-navy.jpg', 675, XNAVY, { planeTop: 230, planeW: 480, glow: 'rgba(0,0,10,.5)' }));
+specs.push(flatPoster('xmas-topdown-red-story.jpg', 960, XRED, { planeTop: 370, planeW: 480, glow: 'rgba(40,0,6,.45)' }));
+
 (async () => {
   fs.mkdirSync(OUT, { recursive: true });
   const browser = await launch();
