@@ -65,7 +65,7 @@ ${spec.front ? `<div style="position:absolute;inset:0;z-index:4">${spec.front}</
       el.style.fontSize = (100 * Number(el.dataset.w)) / el.getBoundingClientRect().width + 'px';
     }
   });
-  await page.locator('#art').screenshot({ path: outFile, type: 'jpeg', quality: 80 });
+  await page.locator('#art').screenshot({ path: outFile, type: 'jpeg', quality: spec.quality || 80 });
   for (const f of fs.readdirSync(path.dirname(outFile))) if (f.startsWith('.art-')) fs.unlinkSync(path.join(path.dirname(outFile), f));
   return { w: W, h: H };
 }
